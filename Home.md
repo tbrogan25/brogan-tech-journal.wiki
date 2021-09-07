@@ -2,5 +2,5 @@
 
 ## Course
 
-* [[SYS-140-01]]
+* [[SYS-140-01: Systems Fundamentals]]
 

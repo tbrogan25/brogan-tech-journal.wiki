@@ -1,2 +1,2 @@
-* In this lab, I imported a pre-made Windows 10 .ovm (Open Virtualization Format) file into VMware, and powered on the virtual machine.
+* In this lab, I imported a pre-configured Windows 10 .ovm (Open Virtualization Format) file into VMware, and powered on the virtual machine.
 * To import the file into VMware, I selected 'File' and then 'Open,' which allowed me to select the .ovf file in my Documents folder.

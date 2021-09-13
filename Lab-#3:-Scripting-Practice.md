@@ -4,4 +4,4 @@
 * In a script file, a variable can be created by using the 'set' command, followed by the variable's name. You can then call on the variable's value with the 'echo' command, which will display the value it's been given. An example is as follows:
 
   * set name = Tim
-    echo My name is %name% 
+    * echo My name is %name% 

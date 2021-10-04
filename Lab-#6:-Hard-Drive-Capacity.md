@@ -1,0 +1,3 @@
+* In this lab, I determined the full capacity of a system's disk along with the space specifically allocated to the OS.
+* To view the total capacity of one's drive, one can use a command prompt and type: "wmic diskdrive get size" while to view the useable space of a drive, one can use File Explorer and view the properties of it.
+* The 'wmic' command can be used to retrieve lots of information about a drive, such as the number of cylinders, tracks, sectors, and sectors per byte, along with the total capacity of a drive, the capacity of each logical disk, and drive identifiers. 

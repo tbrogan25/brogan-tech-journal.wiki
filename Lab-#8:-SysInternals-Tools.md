@@ -1,1 +1,3 @@
-* Hi
+* In this lab, I used three different SysInternals Tools (ProcessExplorer, AutoRuns, and Disk Utilities) to analyze various system processes and directory details.
+* Private Bytes describes the present amount of memory which a certain process has allocated that cannot be shared with other running processes, while a Working Set describes the size of a process' Working Set, the set of memory pages recently touched by the threads of a process.
+* To run the Autoruns program from the command line, one can access the folder it resides in within File Explorer and type 'cmd' in the upper path bar. The '-c' tag 

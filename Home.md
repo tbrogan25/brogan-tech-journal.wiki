@@ -1,4 +1,4 @@
-# Tim Brogan's Tech Journal!
+# Tim Brogan's Tech Journal
 
 ## Course
 

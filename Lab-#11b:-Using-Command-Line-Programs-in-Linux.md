@@ -1,0 +1,2 @@
+* In this lab, I explored the capabilities of Xubuntu's command-line via multiple commands and their respective options, such as:
+  * The 'man' command, which allows a user to view the manual pages, or instructions, of a desired command. For example, one would type "man ping" if they'd like to see all possible options and capabilities of the command.

@@ -1,4 +1,4 @@
 * In this lab, I viewed and then changed my current machine's password and account-lockout policies.
 * To display the Local Security Policy of a Windows machine, one can simply type "local security policy" in Windows Search until the option appears, and then click on it. This will display the main window for all policy settings.
 * To access the Local Security Policy of a Windows machine, one can select various types of policies and change the settings they contain within the aforementioned window.
-* To set the Password and Lockout policies of a Windows machine, one can find the Local Security Policy window and manually change the values of various settings within these respective policy directories.
+* To set the Password and Lockout policies of a Windows machine, one can find the Local Security Policy window and manually change the values of various settings within these respective policy directories, which are near the top.

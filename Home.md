@@ -6,7 +6,7 @@
 
 ## [[Work]]
 
-## [[Miscellaneous]]
+## Miscellaneous
 
 * [[PC QuickHelp]]
 

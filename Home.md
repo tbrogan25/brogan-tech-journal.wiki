@@ -4,8 +4,6 @@
 
 * [[SYS-140-01]]
 
-## [[Work]]
-
 ## Miscellaneous
 
 * [[PC QuickHelp]]

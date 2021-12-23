@@ -1,4 +1,4 @@
-* When a Windows system is stuck in an "update-loop," in which the system continues to display a spinning update wheel even after manual rebooting it, one can examine the drive's file system and navigate to, within the root directory, "Windows" > "SoftwareDistribution" and delete all of the contents within to break out of the loop.
+* When a Windows system is stuck in an "update-loop," in which the system continues to display a spinning update wheel even after manually rebooting it, one can examine the drive's file system and navigate to, within the root directory, "Windows" > "SoftwareDistribution" and delete all of the contents within to break out of the loop.
 
 * eMMC stands for "Embedded MultiMediaCard," which is a flash memory storage-medium found in phones and cheap laptops, soldered to the motherboard. They are typically not as fast as SSDs as they tend to have fewer memory gates, meaning same speed but unequal volume. Useful for budget and home PCs.
 

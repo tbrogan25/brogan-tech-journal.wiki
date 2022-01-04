@@ -17,4 +17,5 @@
     * Ex: Windows 10 21H1 (Released in the first half (H1) of 2021).
 
 * A PoE injector is a small device that plugs into an outlet and in turn adds power to an Ethernet cable.
-* Fans running very fast and heating up fast, check CPU clock speeds (current versus original). Turn off hyper-threading/Turbo Boost
+
+* If fans are running very fast and heating up, check CPU clock speeds and compare it to the base speed. A customer complained of this and had Intel TurboBoost enabled.

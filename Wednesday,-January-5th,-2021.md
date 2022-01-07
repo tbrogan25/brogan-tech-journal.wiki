@@ -15,7 +15,7 @@
             * HKEY_CURRENT_USER\SOFTWARE\Microsoft\Windows\CurrentVersion\Run
             * HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Run
         * Attempted to install Windows updates, which did nothing.
-        * Attempted to uninstall mouse drivers, update them, and manually download mouse drivers from Lenovo Support.
+        * Attempted to uninstall mouse drivers, update them, and manually download new drivers from Lenovo Support.
         * Attempted to perform multiple in-place upgrades with different Windows 10 versions, which all failed.
         * Attempted to reset Windows as well as uninstalling past updates to no avail.
         * Swapped memory sticks, causing system to not boot.

@@ -18,6 +18,8 @@
         * Attempted to uninstall mouse drivers, update them, and manually download mouse drivers from Lenovo Support.
         * Attempted to perform multiple in-place upgrades with different Windows 10 versions, which all failed.
         * Attempted to reset Windows as well as uninstalling past updates to no avail.
+        * Swapped memory sticks, causing system to not boot.
+
 * In Windows, holding the Shift key while simultaneously deleting a file or folder permanently deletes it instead of first moving it to the Recycle Bin.
 
 * 

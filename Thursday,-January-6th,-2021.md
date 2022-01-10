@@ -1,5 +1,5 @@
 * Problem: User experiences "Send/Receive Error" in Outlook and likewise, is not receiving any emails past a specific date.
-    * Log into the user's domain (AOL.com, as they're using an AOL account within Outlook) and generate a OTP within Security settings.
+    * Log into the user's domain account online (AOL.com, as they're using an AOL account within Outlook) and generate a OTP within Security settings.
     * Navigate to:
         * File > Account Settings > Manage Profiles > Email Accounts
         * Select the specified user account

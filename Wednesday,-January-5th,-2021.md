@@ -22,6 +22,4 @@
 
 * In Windows, holding the Shift key while simultaneously deleting a file or folder permanently deletes it instead of first moving it to the Recycle Bin.
 
-* Windows.old
-
-* Apple sync folder 
+* Windows.old folders are found in the root directory after upgrading from one version of Windows to another and contains all the files and data from the previous Windows installation, which can be safely deleted as long as you don't want to revert back to that version of Windows.

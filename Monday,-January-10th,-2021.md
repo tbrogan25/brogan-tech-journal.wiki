@@ -13,4 +13,5 @@
     * "Use the following DNS server addresses" 
     * Input desired DNS server address
 
-*
+* Rename the Windows PC name by visiting:
+    * "Settings" > "System" > "About" > "Rename this PC" and then inputting the desired name

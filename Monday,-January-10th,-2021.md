@@ -2,13 +2,13 @@
     * If users don't already have Microsoft accounts, they can create them using their email addresses. 
 
 * To set a computer with a fixed IP address, visit:
-    * Control Panel 
-    * Network and Internet 
-    * Network and Sharing Center 
-    * Change adapter settings 
-    * Properties [of Ethernet or WiFi] 
-    * Internet Protocol Version 4 (TCP/IPv4)
-    * Use the following IP address 
-    * Input desired IP address] 
-    * Use the following DNS server addresses 
-    * [Input desired DNS server address] 
+    * "Control Panel" 
+    * "Network and Internet" 
+    * "Network and Sharing Center" 
+    * "Change adapter settings" 
+    * "Properties" [of Ethernet or WiFi] 
+    * "Internet Protocol Version 4 (TCP/IPv4)"
+    * "Use the following IP address" 
+    * Input desired IP address
+    * "Use the following DNS server addresses" 
+    * Input desired DNS server address

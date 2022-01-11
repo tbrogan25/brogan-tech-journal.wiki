@@ -12,3 +12,5 @@
     * Input desired IP address
     * "Use the following DNS server addresses" 
     * Input desired DNS server address
+
+*

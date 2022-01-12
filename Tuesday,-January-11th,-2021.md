@@ -4,3 +4,4 @@
 * To find the correct software or drivers for a printer/scanner, simply search "[printer model name] drivers" and only use official site results.
 
 * Printers use letters at the end of their model names, each having individual meaning. For example, the HP Color LaserJet Pro MFP M477fnw can be identified as having a fax capability (f), wired (n, for networking) and wireless (w) networking capabilities. Also, MFP means multi-function printer.
+    * https://www.internet-ink.com/blog/printing/2018/01/05-letters-at-the-end-of-my-printer-model

@@ -5,7 +5,7 @@
         * Login with Cyber.local username and password
         * Select Launch Vsphere Client (HTML5)
         * Input the password for the VM itself: Ch@mpl@1n!22
-    * The "sudo" command within Linux stands for "superuser do," which allows you to access an administrative privileges "without a need to change your identity"
+    * The "sudo" command within Linux stands for "superuser do," which allows you to access administrative privileges "without a need to change your identity"
         * Source: https://www.redhat.com/sysadmin/difference-between-sudo-su
 * No outstanding issues
 * To clear the ARP cache in an Xubuntu system, use the command:

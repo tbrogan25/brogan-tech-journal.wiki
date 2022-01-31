@@ -1,4 +1,4 @@
-* In this lab, I pinged various devices after clearing my ARP cache and used Wireshark to view the process of requesting and receiving device MAC addresses.
+* In this lab, I pinged various devices after clearing my ARP cache and then used Wireshark to view the process of requesting and receiving device MAC addresses.
 * Useful instructions:
     * To gain access to the Xubuntu VM:
         * Visit https://vcenter01.cyber.local

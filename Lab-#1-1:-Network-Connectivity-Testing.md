@@ -8,4 +8,6 @@
     * "ipconfig /all" command - displays my device's IPv4 address, subnet mask, default gateway, physical address, and DNS server information
     * "tracert [external website]" command - reports each router encountered between your workstation and destination site
     * "nslookup [external website]" command - displays IP addresses and actual name of websites
-* To open a command prompt in Windows, type "cmd" in the Search bar and press Enter or use the Windows Key + R and type "cmd."
+* To open a command prompt in Windows, either:
+    * type "cmd" in the Search bar and press Enter, or 
+    * use the Windows Key + R and type "cmd," then press Enter

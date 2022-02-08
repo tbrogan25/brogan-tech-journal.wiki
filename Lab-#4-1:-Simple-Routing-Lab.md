@@ -6,4 +6,4 @@
     * Viewed the interface list, chose the desired interface (eth0 or eth1), and chose 'Actions'
     * Chose 'Config'
     * Chose 'Manually Define IP Address' from the Address bar
-    * Input the desired IP
+    * Input the corresponding device IP

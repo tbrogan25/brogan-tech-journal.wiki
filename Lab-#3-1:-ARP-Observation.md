@@ -9,8 +9,8 @@
         * Source: https://www.redhat.com/sysadmin/difference-between-sudo-su
 * To open an admin command prompt, I:
     * Clicked the circular, blue Xubuntu logo in the top left
-    * Chose 'Accessories' then 'Command Prompt'
-    * Typed the "sudo" command to gain administrative privileges
+    * Chose the 'Terminal Emulator' option
+    * Typed "sudo" before a desired command and then entered my password to temporarily gain administrative privileges
 * To clear the ARP cache in an Xubuntu system, use the command:
     * "sudo ip neigh flush all"
 * To see any ARP packets within Wireshark, use the "arp" filter

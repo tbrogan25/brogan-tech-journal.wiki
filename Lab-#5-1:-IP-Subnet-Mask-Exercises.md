@@ -8,5 +8,8 @@
     * All bits with the value '1' are included in the network ID
     * All bits with the value '0' are included in the host ID
     * Example:
+        * Subnet mask: 255.255.255.0. What's the host ID of 8.8.8.8?
+        * Subnet mask in binary: 11111111.11111111.11111111.00000000
+        * Therefore, the host ID is the last octet, and is thus 0.0.0.8.
 * To create a subnet ID within an IP address, I:
     * Add bits from the host ID to the existing network ID, elongating the existing subnet mask

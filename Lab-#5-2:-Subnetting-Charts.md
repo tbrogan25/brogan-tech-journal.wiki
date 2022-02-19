@@ -7,6 +7,6 @@
 * Given a subnet network address, how would you determine...
     * The broadcast address?
         * It is the highest possible IP in a subnet.
-        * For example, in the 192.168.0.1/24 subnet, the broadcast address would be 192.168.0.255. There is no higher possible IP as this subnet can only support 254 hosts.
+        * For example, in the 192.168.0.0/24 subnet, the broadcast address would be 192.168.0.255. There is no higher possible IP as this subnet can only support 254 hosts.
     * The range of usable IP addresses?
-        * It is the total amount of IPs minus 2. Therefore, using the last subnet as an example, the range of usable IPs would be 254. 2^8 is equal to 256; 256 - 2 is 254.
+        * It is the total amount of IPs between the network address and broadcast address. Using the previous example, the total range is 192.168.0.1 - 192.168.0.254.

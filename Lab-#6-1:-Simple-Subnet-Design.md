@@ -1,4 +1,3 @@
-* In this lab, I
 * If I must support X equal-sized subnets, I will need to include (2^? >= X) bits in my subnet ID.
     * For example, if I am tasked with supporting 5 equal-sized subnets, I will determine how many bits support 5 subnets.
     * To do this, I will ask myself, "2 to the power of what number is equal to or greater than 5?"

@@ -12,3 +12,5 @@
     * Create and name an address list for the IP addresses that will be using the public NAT address
         * Router(config)#access-list 1 permit 192.168.3.0 0.0.0.255
     * Assign both the address pool and address list to the interfaces, basically saying that the address list of devices on the inside interface can be translated to the address pool for public communication.
+* To view the NAT table of a router, type:
+    *  Router#sh ip nat translations 

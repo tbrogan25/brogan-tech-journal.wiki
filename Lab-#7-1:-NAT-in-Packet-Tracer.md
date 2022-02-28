@@ -1,0 +1,2 @@
+* For NAT translation, we'll need to define the "inside" and "outside" interfaces for the "inside" devices that want to share an "outside" IP address.
+* When sending a packet from inside a network to outside of it, its source IP address will change based upon the interface (similar to how source and destination MAC addresses change over transmission!). For example, the source IP address within the inside interface is the device's private IP, however when the packet arrives at the outside interface, its source IP address changes to the public NAT address.

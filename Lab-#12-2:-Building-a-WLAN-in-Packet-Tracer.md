@@ -1,0 +1,3 @@
+* In this lab, I used Cisco Packet Tracer to configure a wireless network, including a physical router, wireless router and multiple devices, all while being secured by the WPA2 protocol. 
+* Three laptops were connected to a wireless router which then had direct contact with a physical router, of which had a web server connected to it. 
+* Because the wireless network had SSID Broadcast disabled, I had to manually configure the connection on each device.

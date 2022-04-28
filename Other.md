@@ -1,0 +1,3 @@
+* To see whether a Windows system has a SSD or HDD, run "dfrgui"
+* To see a Windows PC's Remote Desktop name, go to Settings > System > Remote Desktop
+* The "Fast Startup" option in Windows Control Panel means that even when you shut down your PC, a tiny amount of power is still retained within to promote a faster startup. This is why the "Up Time" option in Task Manager still counts even in between shut-downs.

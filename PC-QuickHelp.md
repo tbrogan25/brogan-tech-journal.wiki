@@ -1,4 +1,4 @@
-* [[Having an organized approach to troubleshooting is key!]]
+* [[Troubleshooting Guide]]
 * [[Other]]
 * [[12/20/2021 to 12/24/2021]]
 * [[01/03/2021 to 01/07/2021]]

@@ -10,9 +10,9 @@
   6. Solving the problem
 * **Troubleshooting Methods**
   - The top-down approach
-    - Find the highest OSI layer that's not working
+    - Find the highest OSI layer that's still working
   - The bottom-up approach
-    - Find the lowest OSI layer that's not working
+    - Find the lowest OSI layer that's still working
   - The divide-and-conquer approach
     - On bigger networks, try and isolate generally where the problem is
   - The follow-the-path approach

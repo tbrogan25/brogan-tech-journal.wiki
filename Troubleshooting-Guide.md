@@ -23,7 +23,7 @@
     - Try to resolve the problem by changing the nonoperational elements to be consistent with the working ones
   - The move-the-problem approach
     - Physically swap components and observe:
-      • Does the problem stay in place?
-      • Does the problem move with the component, or disappear entirely?
+    - Does the problem stay in place?
+    - Does the problem move with the component, or disappear entirely?
     - Can use to isolate the problem and scope it to a single element
     - Then, focus further troubleshooting on that element

@@ -1,1 +1,1 @@
-* iMac Mini 2014
+[[iMac Mini 2014]]

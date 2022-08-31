@@ -4,6 +4,7 @@
         * From computer port to phone port
         * From phone port to injector (with another Ethernet wire providing power to the phone itself via the injector)
         * From injector to wall
+![PoE Injector](https://remake.fs.com/images/community/upload/kindEditor/202106/28/poe-injector-wokring-principle-1624853740-8asXkja5t6.jpg)
     * Used a Fluke to test each wire with the Cable Mapping setting, all signed OK
     * Plugged one end of the Fluke to the Ethernet wire connecting to the laptop and waved the other end near the patch panel, no signal
     * Plugged the first end into the wire most near the wall and then found a signal near the patch panel, meaning that one of the wires or devices between the cable nearest the wall and the computer was faulty

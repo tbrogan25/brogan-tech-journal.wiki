@@ -9,8 +9,8 @@
   * Multiple USB drives containing installers for macOS Catalina and High Sierra
 > Because the Mac mini was too slow to use, I used a [MacBook Pro 13-inch M1 (2020)](https://everymac.com/systems/apple/macbook_pro/specs/macbook-pro-m1-8-core-13-2020-specs.html) for any preparatory work.
 * Installed macOS Monterey on the unused Samsung SSD
-  * Booted into [macOS Recovery](https://support.apple.com/guide/mac-help/macos-recovery-a-mac-apple-silicon-mchl82829c17/12.0/mac/12.0#mchl5abfbb29) on the MacBook by shutting down the device then holding the power button until “Loading startup options” appeared.
-  * Formatted the SSD in Disk Utility by choosing the [APFS file system](https://support.apple.com/guide/disk-utility/file-system-formats-dsku19ed921c/mac) and the [GUID Partition Map](https://support.apple.com/guide/disk-utility/partition-schemes-dsku1c614201/mac).
+  * Booted into macOS Recovery on the MacBook by shutting down the device then holding the power button until “Loading startup options” appeared.
+  * Formatted the SSD in Disk Utility by choosing the APFS file system and the GUID Partition Map.
   * Monterey installed overnight, and in the morning, the MacBook showed its normal log-in screen. (Remember this fact.) 
   * Before beginning the data migration to the SSD, I decided to boot to it for good measure. The SSD appeared as a bootable startup disk but would not let me boot. Upon further inspection of the drive's root directory, I found that there was no data within the 'Users' folder. I then realized that after the macOS Monterey installation had finished, there had been none of the typical user-creation or OS-configuration screens; it just booted to the MacBook. This made me think that leaving the installation to complete overnight had been the cause, that the MacBook had gone to sleep and canceled the necessary OS-configuration screens.
 * I attempted many things to install macOS Monterey onto the SSD with potential problem-causers being the SSD, the Monterey installer in Recovery, and the MacBook itself:
@@ -36,8 +36,7 @@
 * [Cannot install older versions of macOS on Monterey](https://osxdaily.com/2022/03/21/how-to-downgrade-macos-monterey-to-macos-big-sur/)
 * [Apple silicon and Intel-based internet recovery](https://support.apple.com/en-us/HT201255)
 * How to format drives for Monterey, such as the required [file system](https://support.apple.com/guide/disk-utility/file-system-formats-dsku19ed921c/mac) and [partition scheme](https://support.apple.com/guide/disk-utility/partition-schemes-dsku1c614201/mac) (and other versions of macOS)
-* **To check the amount of data on a drive before cloning**
 * [How to disassemble a Mac mini Late 2014](https://www.ifixit.com/Guide/Mac+mini+Late+2014+Hard+Drive+Replacement/32815)
 * [Mac mini Logic Board Removal Tool](https://www.ifixit.com/Store/Tools/Mac-mini-Logic-Board-Removal-Tool/IF145-159?o=3) required for disassembly
-### What I could have done better:
-* Did NOT check hard drive dimensions. Although not plausible to be anything but a 2.5" drive due to size of device, I still didn't check and could have obtained a new drive for nothing.
+* **To check the amount of data on a drive before cloning**
+* **Read the disassembly guide before beginning the process**

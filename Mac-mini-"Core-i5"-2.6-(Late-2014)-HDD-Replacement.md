@@ -24,11 +24,14 @@
   * Now I needed an Intel-based Apple device and the only other device that was available to me was the slow Mac mini. This means I had to install Monterey onto the SSD via the Mac mini instead of the MacBook because **Monterey was not older than the OS that came installed on the Mac mini (it's from 2014).** Also, because the Mac mini was Intel-based instead of Apple Silicon, I didn't have to worry about the SSD being non-Apple. 
   * I plugged the SSD into the Mac mini with the USB to SATA adapter, booted into macOS Recovery using Option+Shift+R (cite) due to it being Intel-based, and successfully installed it on the drive.
 * I began Migration Assistant while booted to the SSD and chose to move the Mac mini's data to the SSD. 
-  * However I failed to acknowledge how much data was on the Mac mini's HDD before choosing a 500GB SSD for the clone and there turned out to be over 500GB of data.
+  * However I failed to acknowledge how much data was on the Mac mini's HDD before choosing a 500GB SSD for the clone. Unfortunately it turned out to be over 500GB of data.
   * We ordered a Samsung 870 EVO 1TB SATA 2.5" SSD and then restarted the Migration Assistant transfer which was successful.
+* Disassembled the Mac mini to replace the HDD with the SSD only to be stopped due to missing a required piece of hardware for disassembly. We ordered the part and successfully replaced the drive.
+* Attached the HDD to the Mac mini via the USB to SATA adapter and migrated its data to the main drive, which is now the SSD. The performance is notably better and the response-time is much faster, booting up in roughly ten seconds.
 ### Things I learned
 * Apple silicon internet recovery
 * m1 cannot install on non-oem drives
-* m1 cannot install any OSs older than the native OS
+* monterey cannot downgrade naturally without wiping and starting over
+* Mac mini tool required for disassembly
 ### What I could have done better:
 * Did NOT check hard drive dimensions. Although not plausible to be anything but a 2.5" drive due to size of device, I still didn't check and could have obtained a new drive for nothing.

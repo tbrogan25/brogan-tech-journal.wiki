@@ -1,4 +1,4 @@
-#### Problem
+## Problem
 **Mac mini is slow.** Device took several minutes to boot and many more to respond after any user input. Basically unusable.
 ### My process
 * Determine if the device had a spinning hard drive

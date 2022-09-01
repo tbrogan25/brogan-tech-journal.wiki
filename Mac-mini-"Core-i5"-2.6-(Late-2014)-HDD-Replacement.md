@@ -29,12 +29,15 @@
 * Disassembled the Mac mini to replace the HDD with the SSD only to be stopped because I was missing a specific tool that was necessary for disassembly. We ordered the part and successfully replaced the drive.
 * Attached the HDD to the Mac mini via the USB-to-SATA adapter and migrated its data to the main drive, which was now the SSD. The performance is now notably better and the response-time is much faster, booting up in roughly ten seconds.
 ### Things I Learned
-* Cannot install to non-OEM Apple drives from an Apple Silicon M1 Mac
-* Cannot install older versions of macOS on Monterey
+* [Cannot install to non-OEM Apple drives from an Apple Silicon M1 Mac or without a non-OEM internal drive.](https://discussions.apple.com/thread/253296956)
+  * The Mac mini with the new non-OEM SSD may not be able to install macOS Ventura when it releases if it keeps these specifications
+  * To potentially fix this, I can plug the old Apple HDD into the Mac, boot to it, download the Ventura installer and install it on the SSD.
+  * But first, before any of that, just make sure that you really cannot install Monterey/Ventura from a non-OEM drive. Attempt to download the installer on a USB or blank SSD first.
+* [Cannot install older versions of macOS on Monterey](https://osxdaily.com/2022/03/21/how-to-downgrade-macos-monterey-to-macos-big-sur/)
 * [Apple silicon and Intel-based internet recovery](https://support.apple.com/en-us/HT201255)
-* How to format drives for Monterey (and other versions of macOS)
+* How to format drives for Monterey, such as the required [file system](https://support.apple.com/guide/disk-utility/file-system-formats-dsku19ed921c/mac) and [partition scheme](https://support.apple.com/guide/disk-utility/partition-schemes-dsku1c614201/mac) (and other versions of macOS)
 * **To check the amount of data on a drive before cloning**
-* [How to disassemble a Mac mini 2.6](https://www.ifixit.com/Guide/Mac+mini+Late+2014+Hard+Drive+Replacement/32815)
+* [How to disassemble a Mac mini Late 2014](https://www.ifixit.com/Guide/Mac+mini+Late+2014+Hard+Drive+Replacement/32815)
 * [Mac mini Logic Board Removal Tool](https://www.ifixit.com/Store/Tools/Mac-mini-Logic-Board-Removal-Tool/IF145-159?o=3) required for disassembly
 ### What I could have done better:
 * Did NOT check hard drive dimensions. Although not plausible to be anything but a 2.5" drive due to size of device, I still didn't check and could have obtained a new drive for nothing.

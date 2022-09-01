@@ -29,11 +29,12 @@
 * Disassembled the Mac mini to replace the HDD with the SSD only to be stopped because I was missing a specific tool that was necessary for disassembly. We ordered the part and successfully replaced the drive.
 * Attached the HDD to the Mac mini via the USB-to-SATA adapter and migrated its data to the main drive, which was now the SSD. The performance is now notably better and the response-time is much faster, booting up in roughly ten seconds.
 ### Things I Learned
-* Apple silicon and Intel-based internet recovery
-* How to format drives for Monterey (and other OSs)
-* CHECK AMOUNT OF DRIVE DATA BEFORE GETTING DRIVE
-* m1 cannot install on non-oem drives
-* monterey cannot downgrade naturally without wiping and starting over
-* Mac mini tool required for disassembly
+* Cannot install to non-OEM Apple drives from an Apple Silicon M1 Mac
+* Cannot install older versions of macOS on Monterey
+* [Apple silicon and Intel-based internet recovery](https://support.apple.com/en-us/HT201255)
+* How to format drives for Monterey (and other versions of macOS)
+* **To check the amount of data on a drive before cloning**
+* [How to disassemble a Mac mini 2.6](https://www.ifixit.com/Guide/Mac+mini+Late+2014+Hard+Drive+Replacement/32815)
+* [Mac mini Logic Board Removal Tool](https://www.ifixit.com/Store/Tools/Mac-mini-Logic-Board-Removal-Tool/IF145-159?o=3) required for disassembly
 ### What I could have done better:
 * Did NOT check hard drive dimensions. Although not plausible to be anything but a 2.5" drive due to size of device, I still didn't check and could have obtained a new drive for nothing.

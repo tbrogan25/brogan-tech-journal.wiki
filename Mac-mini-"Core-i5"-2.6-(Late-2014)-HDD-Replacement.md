@@ -7,6 +7,6 @@
   * Samsung 870 EVO 500GB SATA 2.5" SSD
   * USB to SATA 2.5" Adapter
   * Multiple USB drives containing installers for macOS Catalina and High Sierra
-* Because the Mac mini was too slow to use, I used a [MacBook Pro 13-inch M1 (2020)](https://everymac.com/systems/apple/macbook_pro/specs/macbook-pro-m1-8-core-13-2020-specs.html) for any preparatory work.
+> Because the Mac mini was too slow to use, I used a [MacBook Pro 13-inch M1 (2020)](https://everymac.com/systems/apple/macbook_pro/specs/macbook-pro-m1-8-core-13-2020-specs.html) for any preparatory work.
 ### What I could have done better:
 * Did NOT check hard drive dimensions. Although not plausible to be anything but a 2.5" drive due to size of device, I still didn't check and could have obtained a new drive for nothing.

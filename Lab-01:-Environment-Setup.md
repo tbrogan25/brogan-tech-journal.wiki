@@ -12,11 +12,23 @@ In this lab, I began to build a small enterprise network by configuring multiple
   * Within the firewall, ensure that the network adapters are correctly assigned
     * The network adapters within the firewall shell are configured the same way as in the vSphere settings
     * To ensure their correct configuration, match the adapter MAC addresses within the shell to the ones in the vSphere settings
+    * WAN network adapter: em0
+    * LAN network adapter: em1
   * Manually configure each network adapter's IP address
+    * At the main firewall screen, select '2) Set interface(s) IP address'
+    * Choose the WAN interface, specify a 24-bit subnet mask, and the gateway/name server as **10.0.17.2.** Then make the IP address of the interface itself **10.0.17.112.**
+    * Choose the LAN interface, specify a 24-bit subnet mask, and the gateway/adapter interface as **10.0.5.2**, as the firewall's LAN interface *is* the gateway for the LAN itself
 * Configure the virtual Windows 10 workstation (wks01)
-  * Change the computer's hostname
+  * Change the computer's hostname (Windows 10 Enterprise 1809)
+    * 'Properties' of 'This PC' > 'Change Settings' > 'Change'
+    * Hostname: **wks01-timothy.brogan**
   * Create and log into a new administrative user account
+    * Open 'lusrmgr.msc' > Add user 'timothy.brogan'
+    * Password: S*********12
+    * Add to Administrators group via 'Properties' > 'Member Of' > 'Add'
+    * Log out and then back in to solidify changes
   * Manually configure the computer's IP address
+    * 'Network & Internet settings' > 'Change adapter options' > Right-click on Ethernet adapter > 'Properties' > 'Internet Protocol Version 4 (TCP/IPv4) Properties > 'Use the following IP address' > **10.0.5.100**
 * Connect to the internet by configuring the pfSense firewall through its online console
 
 ## Things I Learned

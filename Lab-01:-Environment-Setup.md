@@ -1,1 +1,1 @@
-* bruh
+In this lab, I began to configure a small enterprise network by using virtual machines provided by VMWare vSphere. 

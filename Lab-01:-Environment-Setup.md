@@ -29,6 +29,12 @@ In this lab, I began to build a small enterprise network by configuring multiple
     * Log out and then back in to solidify changes
   * Manually configure the computer's IP address
     * 'Network & Internet settings' > 'Change adapter options' > Right-click on Ethernet adapter > 'Properties' > 'Internet Protocol Version 4 (TCP/IPv4) Properties > 'Use the following IP address' > **10.0.5.100**
+    * Gateway is the firewall's LAN interface **10.0.5.2**
 * Connect to the internet by configuring the pfSense firewall through its online console
+  * Go to '10.0.5.2' in a browser; log in with default credentials
+  * User: **admin** Password: **pfsense**
+  * Uncheck 'Block private networks from entering via WAN' thus allowing internet access
 
 ## Things I Learned
+* Use the '-n' tag in Windows to determine how many ping request packets are sent, or the '-c' tag in the firewall
+* Use the '-h' tag in Windows to determine the maximum amount of hops to be used for a tracert command

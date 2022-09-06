@@ -34,6 +34,7 @@ In this lab, I began to build a small enterprise network by configuring multiple
   * Go to '10.0.5.2' in a browser; log in with default credentials
   * User: **admin** Password: **pfsense**
   * Uncheck 'Block private networks from entering via WAN' thus allowing internet access
+  * Added to 'timothy.local' domain
 
 ## Things I Learned
 * Use the '-n' tag in Windows to determine how many ping request packets are sent, or the '-c' tag in the firewall

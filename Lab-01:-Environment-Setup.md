@@ -23,7 +23,7 @@ In this lab, I began to build a small enterprise network by configuring multiple
     * 'Properties' of 'This PC' > 'Change Settings' > 'Change'
     * Hostname: **wks01-timothy.brogan**
   * Create and log into a new administrative user account
-    * Open 'lusrmgr.msc' > Add user 'timothy.brogan'
+    * Open 'lusrmgr.msc' > Add user 'timothy.brogan-loc'
     * Password: S*********12
     * Add to Administrators group via 'Properties' > 'Member Of' > 'Add'
     * Log out and then back in to solidify changes

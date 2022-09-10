@@ -11,7 +11,7 @@ In this lab, I configured both a DNS server and domain controller on a Windows S
   * Hostname: ad01-timothy
   * **Domain controllers need a strong password and a static IP!**
 * Install Active Directory Domain Services (ADDS) on server
-  * *ADDS* - Stores information about users and devices on the network, and utilizes domain controllers to give network users access to permitted resources anywhere on the network through a single logon process
+  * ** *ADDS* ** - Stores information about users and devices on the network, and utilizes domain controllers to give network users access to permitted resources anywhere on the network through a single logon process
 * Promote server to domain controller
   * Domain controller stores credentials for domain user accounts as well as a DNS server, meaning it also stores DNS records
   * Add a new forest **(?)** with the root **domain name**: **timothy.local**

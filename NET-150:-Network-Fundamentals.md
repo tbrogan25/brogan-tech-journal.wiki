@@ -1,3 +1,4 @@
+# NET-150: Network Fundamentals
 In this course, I learned about networking technology and the integral part it plays in business and society, including topics like network protocols, services, and topologies, information security, high-speed LAN/WAN topologies, client-server technology, security vulnerabilities, network troubleshooting. Course taken: Spring Semester 2022
 
 * [[Lab #1-1: Network Connectivity Testing]]

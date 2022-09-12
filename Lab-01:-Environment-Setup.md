@@ -30,17 +30,27 @@ I then configured the virtual Windows 10 workstation (wks01) on the LAN by creat
   * Hostname: **wks01-timothy.brogan**
 
 ### Create new admin user account
+
   * Open 'lusrmgr.msc' to add a new local user and configure username and password
   * Add to Administrators group via 'Properties' > 'Member Of' > 'Add'
   * Log out and then back in to apply changes
   * Manually configure the computer's IP address
-    * IP address: **10.0.5.100**
-    * Gateway: **10.0.5.2**
-* Connect to the internet by configuring the pfSense firewall through its online console
-  * Go to '10.0.5.2' in a browser; log in with default credentials
-  * User: **admin** Password: **pfsense**
-  * Uncheck 'Block private networks from entering via WAN' thus allowing internet access
-  * Added to 'timothy.local' domain
+    * IP address: 10.0.5.100/24
+    * Gateway: 10.0.5.2 (fw01)
+
+  ### Log-in Credentials
+
+  * **User: timothy.brogan-loc**
+
+  * **Pass: S*********12**
+
+## Windows 10 Internet Access
+To connect to the internet, I needed to configure fw01 through its online console. Here, I added a hostname, domain, and DNS server address along with unchecking 'Block private networks from entering via WAN' to allow internet access
+
+### fw01 Configuration
+  * **Hostname: fw01-timothy**
+  * **Domain: timothy.local**
+  * **DNS server address: 8.8.8.8**
 
 ## Things I Learned
 * Use the '-n' tag in Windows to determine how many ping request packets are sent, or the '-c' tag in the firewall

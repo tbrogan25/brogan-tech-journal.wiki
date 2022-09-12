@@ -1,6 +1,6 @@
 # Tim Brogan's Tech Journal
 
-Within this Wiki, you'll find detailed notes on the technical processes and experiences I encounter in school, work, and on my own. This will include brief to detailed summaries of the work but also documentation on new topics and tidbits of information. For me, writing things down is key -- that's why I have my name at the top, I'd forget it otherwise.
+Within this Wiki, you'll find detailed notes on the technical processes and experiences I encounter in school, work, and on my own. Includes: brief to detailed summaries of work but also documentation of new topics and information. Documenting helps me remember -- that's why I have my name at the top, I'd forget it otherwise.
 
 ## Course
 

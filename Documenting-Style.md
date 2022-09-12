@@ -4,11 +4,16 @@ For a Lab Tech Journal entry:
 Text here
 ## Subsection Title
 Describe in brief any topic definitions
+
 Credentials
+
 Commands
 ## Subsection Title
 Describe in brief any topic definitions
+
 Credentials
+
 Commands
 
-* 
+* Only add new or useful info to these subsections. Not everything
+* For commands, quote code with '''

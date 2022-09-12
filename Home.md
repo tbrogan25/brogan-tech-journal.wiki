@@ -7,7 +7,7 @@ Within this Wiki, you'll find detailed notes on the technical processes and expe
 * [[SYS-140: Systems Fundamentals]]
 * [[NET-150: Network Fundamentals]]
 * [[NET-215: Network Protocols]]
-* [[SYS-255: System Administration and Network Services I]]
+* [[SYS-255: System Administration & Network Services I]]
 
 ## Other
 

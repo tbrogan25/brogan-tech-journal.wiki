@@ -10,7 +10,7 @@ Credentials
 Commands
 ## Subsection Title
 Describe in brief any topic definitions
-# Other SubHeader
+### Other SubHeader
 Credentials
 
 Commands

@@ -1,3 +1,4 @@
+### DNS and ADDS Role
 ## Summary
 In this lab, I configured both a DNS server and domain controller on a Windows Server 2019 machine. Setting up a DNS server will remove the need for me to remember the IP addresses of machines I will commonly communicate with.
 

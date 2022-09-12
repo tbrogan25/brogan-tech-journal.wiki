@@ -57,10 +57,15 @@ To connect to the internet, I needed to configure fw01 through its online consol
 
 ## Commands
 * **ping** - sends packets to another host in an attempt to determine a connection
+
   ``` ping -n [number] [destination IP address/name] ``` - determines how many ping request packets are sent in Windows (the default is 4)
+
   ``` ping -c [number] [destination IP address/name] ``` - determines how many ping request packets are sent in the pfSense firewall
+
 * **ipconfig** - displays the system's current IP address, subnet mask, and default gateway
 * **tracert** - traces and displays the details of each hop between the host and a specified destination
+
   ``` tracert -h [number] [destination IP address/name] ``` - determines the maximum amount of hops to make the route with
+
 * **whoami** - Windows command that shows the current logged-in user's username
 * **hostname** - Windows command that shows the system's full name

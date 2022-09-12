@@ -1,6 +1,6 @@
 # Environment Setup
 ## Summary 
-In this lab, I began to build a (virtual) small enterprise network by configuring multiple VMWare vSphere virtual machines, including a Windows 10 workstation and pfSense firewall. The firewall is the gateway between the Windows 10 workstation's local-area network and a wide-area network. Note that the provided virtual machines were untouched prior to beginning the lab. 
+In this lab, I began to build a (virtual) small enterprise network by configuring multiple VMWare vSphere virtual machines, including a Windows 10 workstation and pfSense firewall. The firewall is the gateway between the Windows 10 workstation's local-area network and a wide-area network. Log in to vSphere with cyber.local credentials at [vcenter02.cyber.local](https://vcenter02.cyber.local/). Note that the provided virtual machines were untouched prior to beginning the lab. 
 
 ## pfSense Firewall
 Within the vSphere settings, I added two network adapters to the firewall (fw01) with one servicing the LAN and the other servicing the WAN. Then within the firewall, I ensured both adapters were assigned to the correct network by comparing the MAC addresses in the shell to the ones in the vSphere settings. Next, I manually configured each network adapter's IP address within the firewall shell.
@@ -48,10 +48,19 @@ I then configured the virtual Windows 10 workstation (wks01) on the LAN by creat
 To connect to the internet, I needed to configure fw01 through its online console. Here, I added a hostname, domain, and DNS server address along with unchecking 'Block private networks from entering via WAN' to allow internet access
 
 ### fw01 Configuration
+
   * **Hostname: fw01-timothy**
+
   * **Domain: timothy.local**
+
   * **DNS server address: 8.8.8.8**
 
-## Things I Learned
-* Use the '-n' tag in Windows to determine how many ping request packets are sent, or the '-c' tag in the firewall
-* Use the '-h' tag in Windows to determine the maximum amount of hops to be used for a tracert command
+## Commands
+* **ping** - sends packets to another host in an attempt to determine a connection
+  ``` ping -n [number] [destination IP address/name] ``` - determines how many ping request packets are sent in Windows (the default is 4)
+  ``` ping -c [number] [destination IP address/name] ``` - determines how many ping request packets are sent in the pfSense firewall
+* **ipconfig** - displays the system's current IP address, subnet mask, and default gateway
+* **tracert** - traces and displays the details of each hop between the host and a specified destination
+  ``` tracert -h [number] [destination IP address/name] ``` - determines the maximum amount of hops to make the route with
+* **whoami** - Windows command that shows the current logged-in user's username
+* **hostname** - Windows command that shows the system's full name

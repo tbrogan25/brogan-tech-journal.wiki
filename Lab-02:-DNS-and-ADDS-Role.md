@@ -1,6 +1,6 @@
 # DNS and ADDS Role
 ## Summary
-In this lab, I used Active Directory Domain Services to configure both a DNS server and domain controller on a Windows Server 2019 machine which will service the virtual 10.0.5.0/24 network. 
+In this lab, I used Active Directory Domain Services to configure both a DNS server and domain controller on a Windows Server 2019 machine which will service the virtual 10.0.5.0/24 network. I created a domain administrator account as well as a regular domain user account. 
 
 **Setting up a DNS server on a LAN is necessary to resolve local device IP addresses to their hostnames, meaning I don't have to remember each local machine's IP address.** 
 
@@ -65,67 +65,13 @@ I can add a reverse primary lookup for all IP addresses in the network.
 **Pass: t*********20**
 
 ## Joining wks01 to timothy.local
-wks01's DNS server needs to be changed to ads01 (10.0.5.5) to utilize the new DNS records. Anytime a new system joins a domain, it needs to point to the domain's specific DNS server. Before joining the domain, wks01 can ping fw01 and ad01 by IP address and fully-qualified domain name, but not hostname. 
-**When communicating with a host by specifying its FQDN, the DNS server successfully resolves that hostname to its IP address. However, I cannot communicate with a device via its simple unqualified hostname because wks01 is not joined to the domain and it doesn't have a DNS suffix (timothy.local).
+wks01's DNS server needs to be changed to ad01 (10.0.5.5) to utilize the new DNS records. Anytime a new system joins a domain, it needs to point to the domain's specific DNS server. Before joining the domain, wks01 can ping fw01 and ad01 by IP address and fully-qualified domain name, but not hostname. 
+
+**When communicating with a host by specifying its FQDN, the DNS server successfully resolves that hostname to its IP address. However, I cannot communicate with a device via its simple unqualified hostname because wks01 is not joined to the domain and it doesn't have a DNS suffix (timothy.local).**
+
   * **For more clarification, the domain-less wks01 (wks01-timothy.brogan-loc) uses ad01 as its DNS server. It can communicate with fw01 via its FQDN because that's the name that the DNS server resolved its IP address to. But it cannot communicate with fw01 via it's unqualified hostname (fw01-timothy) until wks01 is joined to the same domain, where they will have the same domain suffixes.**
 
+To join a device to a domain, it requires domain administrator credentials. Then restart. Now within Active Directory Users and Computers on ad01, wks01-timothy should be added to the domain under the Computers directory. Now, fw01 can successfully be pinged via its simple hostname.
 
-
-
-
-
-
-
-
-
-nslookup
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-## Setup
-* Configure the Windows Server 2019 machine (ad01) 
-  * Ensure network adapter is on the LAN via vSphere settings
-  * Password: t********20
-  * IP: **10.0.5.5/24**
-  * Gateway: **10.0.5.2** (fw01 LAN adapter)
-  * DNS: **10.0.5.2** (fw01 LAN adapter)
-  * Hostname: ad01-timothy
-  * **Domain controllers need a strong password and a static IP!**
-* Install Active Directory Domain Services (ADDS) on server
-  * *ADDS* - Stores information about users and devices on the network, and utilizes domain controllers to give network users access to permitted resources anywhere on the network through a single logon process
-* Promote server to domain controller
-  * Domain controller stores credentials for domain user accounts as well as a DNS server, meaning it also stores DNS records
-  * Add a new forest **(?)** with the root **domain name**: **timothy.local**
-  * Directory Services Restore Mode (DSRM) (Used to recover directory in case of disaster): t*********20
-  * Although both accounts are called 'Administrator,' Domain Admins have power over items within an AD domain, whereas Local Admins have power over items within the singular installed OS and not within AD. 
-* Configure DNS server on Windows Server
-  * DNS server address points to the Windows Server itself (127.0.0.1) instead of firewall
-  * Any names that need to be resolved which have addresses outside of the LAN get sent to the firewall 
-  * But the server cannot resolve local device names to IP addresses without a specified DNS record (cannot ping 'fw01-timothy.local' only its IP)
-  * 
-
-
-## Things I Learned
+## Commands
+``` nslookup [IP address; hostname; domain name] ``` - displays DNS server information

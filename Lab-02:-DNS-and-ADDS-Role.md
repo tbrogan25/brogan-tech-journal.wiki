@@ -39,7 +39,7 @@ I first configured the server's network adapter to be on the LAN and then booted
 After promoting ad01 to a domain controller, ad01's DNS server points to itself (127.0.0.1), meaning DNS queries not handled locally are sent to fw01 which will use its own DNS server. But to access local machines by hostname instead of IP address, I need to create DNS records on the server to resolve the hostnames to their respective IP addresses.
 * Open DNS Manager from Server Manager's Tools menu
 * Find my domain's directory under Forward Lookup Zones. An A record (resolves hostnames to IP addresses) already existed for ad01, meaning anyone using ad01 as a DNS server could ping ad01 by hostname
-* Create a new host in this directory for fw01 by inputting its hostname and IP address. Then create an associated PTR record (resolves IP addresses to hostnames) for an inverse query
+* Create a new host in this directory for fw01 by inputting its hostname and IP address. Then create an associated PTR record (resolves IP addresses to hostnames) for an inverse query.
 **However, I could not get a hostname from an IP address without creating a reverse lookup zone**
 
 ### Reverse DNS

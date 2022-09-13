@@ -69,7 +69,7 @@ wks01's DNS server needs to be changed to ad01 (10.0.5.5) to utilize the new DNS
 
 **When communicating with a host by specifying its FQDN, the DNS server successfully resolves that hostname to its IP address. However, I cannot communicate with a device via its simple unqualified hostname because wks01 is not joined to the domain and it doesn't have a DNS suffix (timothy.local).**
 
-  * **For more clarification, the domain-less wks01 (wks01-timothy.brogan-loc) uses ad01 as its DNS server. It can communicate with fw01 via its FQDN because that's the name that the DNS server resolved its IP address to. But it cannot communicate with fw01 via it's unqualified hostname (fw01-timothy) until wks01 is joined to the same domain, where they will have the same domain suffixes.**
+  * **For more clarification, the domain-less wks01 (wks01-timothy.brogan-loc) uses ad01 as its DNS server. It can communicate with fw01 via its FQDN because that's the name that the DNS server resolved its IP address to. But it cannot communicate with fw01 via it's unqualified hostname (fw01-timothy) until wks01 is joined to the same domain or it has the domain suffix.**
 
 To join a device to a domain, it requires domain administrator credentials. Then restart. Now within Active Directory Users and Computers on ad01, wks01-timothy should be added to the domain under the Computers directory. Now, fw01 can successfully be pinged via its simple hostname.
 

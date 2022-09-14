@@ -40,7 +40,7 @@ I then added a corresponding A record on ad01 for dhcp01, meaning other domain d
 
 ## Remote Access to dhcp01 via SSH
 On wks01, I accessed dhcp01 by using Secure Shell (SS) which comes installed by default with Windows 10. 
-* To initiate connection: ```ssh [desired device's hostname]
+* To initiate connection: ```ssh [desired device's hostname]```
 Then enter the password, and the desired device's hostname should show on the terminal in the place of the local hostname. 
 
 ## Commands

@@ -2,6 +2,8 @@
 ## Summary 
 In this lab, I began to build a (virtual) small enterprise network by configuring multiple VMWare vSphere virtual machines, including a Windows 10 workstation and pfSense firewall. The firewall is the gateway between the Windows 10 workstation's local-area network and a wide-area network. Log in to vSphere with cyber.local credentials at [vcenter02.cyber.local](https://vcenter02.cyber.local/). Note that the provided virtual machines were untouched prior to beginning the lab. 
 
+![Capture](https://user-images.githubusercontent.com/89802481/190270994-15452757-d12c-4289-af35-5b092d941d82.PNG)
+
 ## pfSense Firewall
 Within the vSphere settings, I added two network adapters to the firewall (fw01) with one servicing the LAN and the other servicing the WAN. Then within the firewall, I ensured both adapters were assigned to the correct network by comparing the MAC addresses in the shell to the ones in the vSphere settings. Next, I manually configured each network adapter's IP address within the firewall shell.
 

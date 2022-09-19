@@ -17,6 +17,9 @@
 * If this didn't exist and a packet was sent to a nonexistent address, it could be lost and would continue hopping forever
 * 255 is the max value and is decreased by one as it passes each router
 * Router discards packet when TTL reaches 0 and sends a 'Time expired' message to the original sender
+* **```Traceroute``` works by setting the TTL for a packet to 1 and sending it towards the destination host. The first hop will send a "time exceeded" response (TTL=0) and the sending machine now knows the IP address of the first hop.**
+
+Then the tracing machine generates a new packet with TTL 2, and uses the response to determine the machine 2 hops away, and so on.
 
 ### Internet Control Messaging Protocol (ICMP)
 * Used for health/maintenance and delivering system messages

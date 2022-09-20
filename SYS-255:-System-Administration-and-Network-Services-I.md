@@ -4,4 +4,4 @@ In this course, I will learn how to deploy, administer, and troubleshoot common 
 * [[Lab 01: Environment Setup]]
 * [[Lab 02: DNS and ADDS Role]]
 * [[Lab 03: Linux]]
-* [[Lab 03: DHCP]]
+* [[Lab 04: DHCP]]

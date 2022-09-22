@@ -17,3 +17,5 @@ In this lab, I installed and configured Linux DHCP services on dhcp01.timothy.lo
 - Realized ad01 was not pointing to its loopback address as a DNS server and thus could not access its own  records for other machines
 - Now DHCP will not assign lowest IP in its scope because of those misconfigured machines
 - Possible solution: wait for lease time to run out (12 hours), then attempt dhcp on wks01
+https://greenwireit.com/linux/how-to-show-dhcpd-leases-on-centos-and-most-linux-distros/
+- Uninstalled and WORKED!!

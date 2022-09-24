@@ -47,6 +47,12 @@ wks01 was then configured to use DHCP with the first IP in the scope, 10.0.5.100
 * To release a device's current DHCP-assigned IP, use ```ipconfig /release``` and then ```ipconfig /renew``` to renew one.
 * Port 67 is used on DHCP servers to send and receive DHCP packets while Port 68 is used by clients.
 
+## DHCP Exploration with Wireshark
+*
+*
+*
+
+
 ## Commands
 The pipe, or ```|```, is used in between commands to take the output or result from the first command on the left side of the pipe and provide it for the command on the right side of the pipe to use. 
   * For example, to search within a file: ```cat [file path] | grep [string to search for]```

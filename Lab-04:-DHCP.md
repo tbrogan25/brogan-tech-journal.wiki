@@ -62,6 +62,6 @@ I accidentally configured ad01 to have a dynamic IP address via DHCP instead of 
 - Tried using PuTTY to see changes but couldn't access dhcp01. I then pinged but still didn't work via hostname. I knew something was wrong with DNS. Checked DNS records, all were fine.
 - Realized ad01 was not pointing to its loopback address as a DNS server and thus could not access its own  records for other machines
 - Then DHCP would not assign the lowest IP in its scope because of those misconfigured machines. 
-> If the client has previously had a DHCP assigned IP address and it is restarted, the client will specifically request the previously leased IP address in a special DHCPREQUEST packet. [here](https://learn.microsoft.com/en-us/windows-server/troubleshoot/dynamic-host-configuration-protocol-basics?source=recommendations)
 - I attempted to wait for the lease time to run out (12 hours), delete the contents of the configuration file and try again, release and renew wks01's IP, but all did not work.
+> If the client has previously had a DHCP assigned IP address and it is restarted, the client will specifically request the previously leased IP address in a special DHCPREQUEST packet. [here](https://learn.microsoft.com/en-us/windows-server/troubleshoot/dynamic-host-configuration-protocol-basics?source=recommendations)
 - I finally uninstalled and reinstalled the DHCP service, reconfigured it, and then found success.

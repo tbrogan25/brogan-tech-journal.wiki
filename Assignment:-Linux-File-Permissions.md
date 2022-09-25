@@ -1,0 +1,15 @@
+- new group made with name of user for each user created
+- file perms: rwx
+  - user; group; other
+- ls -l to see perms of a FILE
+- ls -ld to see perms of a DIRECTORY
+- useradd + passwd commands
+- groupadd to create new group
+- usermod -aG to add users to group: usermod -aG [group name] [user name]
+- mkdir /[dir name]: for making dir in root dir
+- ls -l / 
+  - "/" is for root directory
+- with root privileges, su - [user name] to switch to that user
+- to change group ownership of a directory/file: chgrp [group that you wish to change to] [directory]
+- to change privileges: chmod g+w [dir/file]
+- perms binary

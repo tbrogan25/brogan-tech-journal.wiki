@@ -20,12 +20,12 @@ In this lab, I created new users, groups, added users to groups, and modified th
   - First group of letters dictate permissions for "user," or ```u```
   - Second group of letters dictate permissions for "group," or ```g```
   - Third group of letters dictate permissions for "other," or ```o```
-- Example of a file where the user that created it has all permissions, the designated group can only read it, and others have no permissions:
+- Example of a file where the user that created it has all permissions, the designated group assigned to the file can only read it, and others have no permissions:
   * ```rwxr-----```
 
 ### Viewing and Changing Permissions
 - ```chmod [initial of category: u; g; o][operand to remove or add permission: +; -][initial of permission type: r; w; x] [dir/file]``` to change privileges
-  * Example: to let the defined group read the ```/accounting directory```, type:
+  * Example: to let the designated group assigned to the directory read the ```/accounting``` directory, type:
     * ```chmod g+r /accounting```
 - ```chgrp [group that you wish to change to] [directory/file]``` to change group ownership of a directory/file
 - ```ls -l``` to see perms of a FILE

@@ -28,6 +28,7 @@ In this lab, I created new users, groups, added users to groups, and modified th
   * Example: to let the designated group assigned to the directory read the ```/accounting``` directory, type:
     * ```chmod g+r /accounting```
 - ```chgrp [group that you wish to change to] [directory/file]``` to change group ownership of a directory/file
+- ```chown [user that you wish to change to] [directory/file]``` to change user ownership of a directory/file
 - ```ls -l``` to see perms of a FILE
 - ```ls -ld``` to see perms of a DIRECTORY
 - ```ls -l / ```
@@ -35,3 +36,12 @@ In this lab, I created new users, groups, added users to groups, and modified th
 
 ### Other
 * With root privileges, ```su - [user name]``` to switch to that user
+
+## Access Control Lists (ACLs)
+Because files and directories are defined with the user and group that created it, ACLs can be used to determine the permissions of other users and groups that may need to access a certain file/directory. 
+
+When using ```ls -l``` or ```ls -ld``` to see the permissions of a specific file or directory, you're seeing the permissions of the specified USER or GROUP that created it or was otherwise declared as the main user or group. This is where ACLs come in: to add permissions for external users and groups.
+
+* ```setfacl -m "u:user:permissions" /path/to/file``` creates an ACL with permissions for a user/s or group
+  * Example: ```setfacl -m u:bob:rwx /accounting/joesaccountingfile.txt```
+* ```getfacl /path/to/file``` to see a specific file or directory's ACL

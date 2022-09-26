@@ -21,7 +21,7 @@ In this lab, I created new users, groups, added users to groups, and modified th
   - Second group of letters dictate permissions for "group," or ```g```
   - Third group of letters dictate permissions for "other," or ```o```
 - Example of a file where the user that created it has all permissions, the designated group can only read it, and others have no permissions:
-  * rwxr-----
+  * ```rwxr-----```
 
 ### Viewing and Changing Permissions
 - ```chmod [initial of category: u; g; o][operand to remove or add permission: +; -][initial of permission type: r; w; x] [dir/file]``` to change privileges

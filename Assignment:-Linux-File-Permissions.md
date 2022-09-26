@@ -15,10 +15,11 @@ In this lab, I created new users, groups, added users to groups, and modified th
 - ```usermod -aG [group name] [user name]``` to add users to group
 
 ### Permissions
-- file perms: ```rwx```
-  - ```r``` for user; ```w``` for group; ```o``` for other
-- perms binary
-
+- File perms: ```rwxrwxrwx```
+  - ```r``` for read; ```w``` for write; ```x``` for execute
+  - First group of letters dictate permissions for "user," or ```u```
+  - Second group of letters dictate permissions for "group," or ```g```
+  - Third group of letters dictate permissions for "other," or ```o```
 
 ### Viewing and Changing Permissions
 - ```chmod [initial of category: u; g; o][operand to remove or add permission: +; -][initial of permission type: r; w; x] [dir/file]``` to change privileges
@@ -30,4 +31,5 @@ In this lab, I created new users, groups, added users to groups, and modified th
 - ```ls -l / ```
   - ```/``` is for root directory
 
-- with root privileges, su - [user name] to switch to that user
+### Other
+* With root privileges, ```su - [user name]``` to switch to that user

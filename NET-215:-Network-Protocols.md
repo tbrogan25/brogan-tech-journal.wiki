@@ -3,5 +3,7 @@ In this course, I'll of the foundational protocols used on the Internet and mode
 ## Topics
 ### Week 3
 * [[Lab 3-2: MAC OUI and MAC Spoofing]]
-### [[Week 4 Notes]]
-### [[Week 5 Notes]]
+### Week 4
+* [[Week 4 Notes]]
+### Week 5 
+* [[Week 5 Notes]]

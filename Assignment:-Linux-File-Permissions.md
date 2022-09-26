@@ -37,7 +37,7 @@ In this lab, I created new users, groups, added users to groups, and modified th
 ### Other
 * With root privileges, ```su - [user name]``` to switch to that user
 
-## Access Control Lists (ACLs)
+## [Access Control Lists (ACLs)](https://www.geeksforgeeks.org/access-control-listsacl-linux/)
 Because files and directories are defined with the user and group that created it, ACLs can be used to determine the permissions of other users and groups that may need to access a certain file/directory. 
 
 When using ```ls -l``` or ```ls -ld``` to see the permissions of a specific file or directory, you're seeing the permissions of the specified USER or GROUP that created it or was otherwise declared as the main user or group. This is where ACLs come in: to add permissions for external users and groups.

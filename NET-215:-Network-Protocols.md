@@ -4,7 +4,6 @@ In this course, I'll of the foundational protocols used on the Internet and mode
 * [[Lab 1-2: Intro to Wireshark]]
 * [[Lab 2-1: OSI Observation Capture]]
 * [[Lab 2-2: Packet Headers]]
-*
 * [[Lab 3-2: MAC OUI and MAC Spoofing]]
 ### [[Week 4 Notes]]
 ### [[Week 5 Notes]]

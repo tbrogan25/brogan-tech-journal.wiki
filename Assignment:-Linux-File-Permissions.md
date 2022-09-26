@@ -26,7 +26,7 @@ In this lab, I created new users, groups, added users to groups, and modified th
 ### Viewing and Changing Permissions
 - ```chmod [initial of category: u; g; o][operand to remove or add permission: +; -][initial of permission type: r; w; x] [dir/file]``` to change privileges
   * Example: to let the defined group read the ```/accounting directory```, type:
-    * chmod g+r /accounting 
+    * ```chmod g+r /accounting```
 - ```chgrp [group that you wish to change to] [directory/file]``` to change group ownership of a directory/file
 - ```ls -l``` to see perms of a FILE
 - ```ls -ld``` to see perms of a DIRECTORY

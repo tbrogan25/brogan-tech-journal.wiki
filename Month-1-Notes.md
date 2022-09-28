@@ -9,3 +9,5 @@
   * ufw deny 22/tcp
 
 * man pages
+* nano
+  * ctrl+o; enter; ctrl+x

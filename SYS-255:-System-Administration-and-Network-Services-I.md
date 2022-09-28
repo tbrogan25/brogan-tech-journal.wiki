@@ -8,3 +8,4 @@ In this course, I will learn how to deploy, administer, and troubleshoot common 
 * [[Assignment: Securing SSH]]
 * [[Assignment: Linux File Permissions]]
 * [[Lab 05: ADDS and Group Policy]]
+* [[Assessment Plan]]

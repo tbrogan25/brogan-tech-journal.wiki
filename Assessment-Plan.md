@@ -35,5 +35,4 @@ Below is a detailed plan for the class "assessment" in which I will recreate the
 * Ping every machine from every machine, by both IP and hostname
 
 ## Network Diagram
-![image](https://user-images.githubusercontent.com/89802481/193728754-6cb3892f-fb15-4387-8d53-3950a532d7ee.png)
-
+![image](https://user-images.githubusercontent.com/89802481/193728883-5f1628f1-672e-402b-886c-039098beead5.png)

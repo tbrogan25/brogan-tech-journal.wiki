@@ -9,3 +9,5 @@ In this course, I'll of the foundational protocols used on the Internet and mode
 * [[Week 5 Notes]]
 ### Week 6
 * [[Week 6 Notes]]
+### Week 8
+* [[Week 8 Notes]]

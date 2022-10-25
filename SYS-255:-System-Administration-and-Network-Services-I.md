@@ -10,3 +10,4 @@ In this course, I will learn how to deploy, administer, and troubleshoot common 
 * [[Lab 05: ADDS and Group Policy]]
 * [[Assessment Plan]]
 * [[Lab 07: Server Core and Remote Administrator Tools]]
+* [[Assignment: DHCP is Down]]

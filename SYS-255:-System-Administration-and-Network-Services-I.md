@@ -11,3 +11,4 @@ In this course, I will learn how to deploy, administer, and troubleshoot common 
 * [[Assessment Plan]]
 * [[Lab 07: Server Core and Remote Administrator Tools]]
 * [[Assignment: DHCP is Down]]
+* [[Lab 08: Apache Installation & Linux Domain Join]]

@@ -1,7 +1,7 @@
 # DHCP is Down
 
 ## Summary
-In this lab, I configured DHCP on my Windows 2019 Server Core machine for my domain and remotely accessed it via Remote Server Administration Tools (RSAT) from the domain controller.
+In this lab, I configured DHCP on my Windows 2019 Server Core machine for my domain and remotely managed it via the domain controller.
 
 ## Installing DHCP Feature
 In Server Manager, select 'Manage,' open the 'Add Roles and Features Wizard,' choose the destination server on which you wish to install DHCP, then navigate to the 'Server Roles' header. Add the 'DHCP Server' Feature.

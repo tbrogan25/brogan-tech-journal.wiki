@@ -1,2 +1,2 @@
-## [[Apache Installation]]
-## [[Linux Domain Join]]
+* ## [[Apache Installation]]
+* ## [[Linux Domain Join]]

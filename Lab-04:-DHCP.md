@@ -38,7 +38,7 @@ command.
 The firewall must be enabled along with allowing the dhcpd service for a successful DHCP server. After adding the service to the firewall, the firewall needs to be reloaded. To see the firewall's allowed services, simply enter ```firewall-cmd --list-all```.
 * To add dhcpd to the firewall: ```firewall-cmd --add-service=dhcp --permanent```
   * Without the ```--permanent``` tag, these settings would be reset upon reboot
-* To reload the firewall: '''firewall-cmd --reload'''
+* To reload the firewall: ```firewall-cmd --reload```
 Then 'dhcpd' should appear in the firewall's service list.
 
 ## DHCP in Use

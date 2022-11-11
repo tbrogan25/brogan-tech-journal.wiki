@@ -13,3 +13,4 @@ In this course, I will learn how to deploy, administer, and troubleshoot common 
 * [[Assignment: DHCP is Down]]
 * [[Lab 08: Apache Installation & Linux Domain Join]]
 * [[Lab 09: Bash]]
+* [[Lab 10: Bandit Bash]]

@@ -56,3 +56,13 @@
 * Substitutes the upper- and lowercase letters of the alphabet to the specified ranges:
   * ```tr 'A-Za-z' 'N-ZA-Mn-za-m' < [filename]'```
 
+## Level 12
+* Hexdump needs to be undone, then that file needs to be decompressed.
+* Hexdump reverse: ```xxd -r [filename]```
+* Then to see what type of compression system was used, use the ```file``` command. 
+  * According to that specific compression system, use the corresponding commands to decompress it. Then redo the cycle, decompressing until you see ASCII text
+* gzip: decompress .gz file w/ ```gzip -d [filename].gz``` 
+* bzip2: decompress .bz2 file w/ ```bzip2 -d [filename].bz2```
+* tar: decompress .tar file w/ ```tar -xf [filename].tar```
+
+

@@ -83,6 +83,27 @@
 * ```nmap -p 31000-32000 localhost```
 * ```nmap -sV --version-intensity 1 -p 31046,31518,31691,31790,31960 localhost```
 * ```openssl s_client -connect localhost:31790``` 
+* Use tmp directory to create a new dir + file of key. Cannot in home directory or from Windows machine
+* File permissions need to be protected. Not accessible by others. 400
+* ssh -i /tmp/key/bandit16_key [user]@[hostname] -p [port]
 
+## Level 17
+* Find difference between two files:
+  * ```diff --normal [file] [file]```
+  * Find output related to passwords.new; output line corresponds to order files were specified
 
+## Level 18
+* Execute command on remote host during ssh connection:
+  * ```ssh [host] [port] [command]```
+
+## Level 19
+* Execute command as another user with their respective file permissions:
+  * ```./bandit20-do cat /etc/bandit_pass/bandit20```
+
+## Level 20
+* Have ```nc``` listen on a port:
+  * ```nc -lv 9999```
+* On other CLI, use ```./suconnect 9999``` to connect to a port and read password
+* On nc CLI, input password
+* Then sends password to other CLI for 21
 

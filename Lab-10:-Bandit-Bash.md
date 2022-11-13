@@ -65,4 +65,24 @@
 * bzip2: decompress .bz2 file w/ ```bzip2 -d [filename].bz2```
 * tar: decompress .tar file w/ ```tar -xf [filename].tar```
 
+## Level 13
+* Connecting to SSH client from SSH host with a private key
+  * ```ssh -i [file w/ private key] [hostname]```
+
+## Level 14
+* Feed input to a server to see what it responds with:
+  * ```echo ["text/commands you wish to see a response to"] | nc [server name] [port]```
+
+## Level 15
+* Use SSL encryption to connect to a remote host:
+  * ```openssl s_client -connect [hostname]:[port #]```
+  * ```openssl s_client -connect localhost:30001```
+  * Then input password of the remote host for an encrypted connection
+
+## Level 16
+* ```nmap -p 31000-32000 localhost```
+* ```nmap -sV --version-intensity 1 -p 31046,31518,31691,31790,31960 localhost```
+* ```openssl s_client -connect localhost:31790``` 
+
+
 

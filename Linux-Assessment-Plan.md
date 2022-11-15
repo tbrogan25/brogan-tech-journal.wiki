@@ -24,7 +24,7 @@
   * ```systemctl enable httpd```
   * ```systemctl start httpd```
 * Content Management 
-
+  * https://www.tecmint.com/install-mediawiki-on-centos-7/
 
 
 
@@ -35,3 +35,7 @@
 * New admin user:
   * timothy
   * t0wnHall!820
+
+* SQL Root User:
+  * root
+  * Ch@mpl@1n!22

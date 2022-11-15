@@ -24,3 +24,14 @@
   * ```systemctl enable httpd```
   * ```systemctl start httpd```
 * Content Management 
+
+
+
+
+## Credentials
+* Localhost login:
+  * root
+  * Ch@mpl@1n!22
+* New admin user:
+  * timothy
+  * t0wnHall!820

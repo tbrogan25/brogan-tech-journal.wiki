@@ -2,8 +2,8 @@
 
 The ```realmd``` service needs to be installed before joining a Linux system to a Windows domain. Use the following commands to install and then join:
 * ```sudo yum install -y realmd samba samba-common oddjob oddjob-mkhomedir sssd```
- * ```realm join --user=[your-domain-admin-username]@[yourdomain.local] [yourdomain.local]``` 
- * ```realm list``` aka ```realm join --user=timothy-brogan-adm@timothy.local timothy.local```
+ * ```realm join --user=[your-domain-admin-username]@[yourdomain.local] [yourdomain.local]``` aka ```realm join --user=timothy-brogan-adm@timothy.local timothy.local```
+ * ```realm list``` 
 
 Now I could SSH to the machine using a domain user:
 * ```ssh alice@timothy.local@web01-timothy```

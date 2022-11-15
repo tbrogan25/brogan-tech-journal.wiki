@@ -39,3 +39,12 @@
 * SQL Root User:
   * root
   * Ch@mpl@1n!22
+
+* SQL Database Name:
+  * tims_wiki
+  * User: tim@localhost
+  * pass: password
+
+* MediaWiki Admin name
+  * timothy
+  * t0wnHall!820

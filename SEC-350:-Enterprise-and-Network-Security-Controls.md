@@ -2,5 +2,5 @@
 In this course, I
 ## Topics
 * [[1: Routing and DMZ]]
-## Notes
+## Lecture Notes
 * [[Week 1 Notes]]

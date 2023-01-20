@@ -8,6 +8,7 @@
 * [[SYS-255: System Administration and Network Services I]]
 * [[SYS-265: System Administration and Network Services II]]
 * [[SYS-320: Automation and Scripting]]
+* [[SEC-260: Web and Applications Security]]
 * [[SEC-350: Enterprise and Network Security Controls]]
 
 

@@ -2,7 +2,7 @@
 
 ## Summary 
 
-In this lab, I configured a network containing multiple 
+In this lab, I built a (virtual) small enterprise network by configuring multiple VMWare vSphere virtual machines, such as a Windows 10 workstation, pfSense firewall, and Windows Server Core and Server 2019 machines. I also installed and configured an Active Directory domain The firewall is the gateway between the Windows 10 workstation's local-area network and a wide-area network. Log in to vSphere with cyber.local credentials at [vcenter02.cyber.local](https://vcenter02.cyber.local/). Note that the provided virtual machines were untouched prior to beginning the lab.
 
 ![image](https://user-images.githubusercontent.com/89802481/212734382-127c8c97-6636-48da-b567-8fbe02099e78.png)
 

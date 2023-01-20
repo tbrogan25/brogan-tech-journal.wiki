@@ -1,5 +1,5 @@
 # SEC-260: Web and Applications Security
-In this course, I 
+In this course, I was introduced to the foundational technologies and security principles of web-based applications, including communication protocols, data formatting standards, client and server-side scripting, databases programming, and interactions within a tiered-application architecture. I gained a perspective on the importance of web applications in the modern enterprise with a focus on security threats, common vulnerabilities, and the practical application of security controls to mitigate those risks.
 
 ## Topics
 * [[Module 1]]

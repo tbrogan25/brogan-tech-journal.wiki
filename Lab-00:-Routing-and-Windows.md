@@ -67,7 +67,7 @@ After installation, I was automatically logged in as a domain administrator (```
 
 ## Server 2019 
 
-I also used ```sconfig``` to configure this machine. This machine will be used to remotely manage ad01 because it utilizes a GUI in contrast to ad01's CLI. Because of this, the corresponding AD Features need to be installed. 
+I also used ```sconfig``` to configure this machine and add it to the timothy.local domain. This machine will be used to remotely manage ad01 because it utilizes a GUI in contrast to ad01's CLI. Because of this, the corresponding AD Features need to be installed. 
 
 ![image](https://user-images.githubusercontent.com/89802481/213950227-14c4db3e-8eac-4ce4-ac6f-fc69c43fee7c.png)
 

@@ -30,6 +30,7 @@ In this lab, I built a (virtual) small enterprise network by configuring multipl
   * DNS Server
 * Hostname
 * Join domain (if applicable)
+* DNS Records
 
 ## pfSense Firewall
 

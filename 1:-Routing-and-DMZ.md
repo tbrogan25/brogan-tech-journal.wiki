@@ -110,6 +110,10 @@ I changed the root user password and created a new sudo account called ```timoth
 Hostname: log01-timothy
 IP: 172.16.50.5/29
 
+I installed the ```httpd``` service and allowed it through the firewall with:
+* ```firewall-cmd --permanent --add-service=http```
+* ```firewall-cmd --permanent --add-service=https```
+
 
 
 

@@ -10,7 +10,7 @@ The default account's (champuser) password needs to be changed and a new sudo ac
   * ```adduser [username]```
 
 * To add a user to the sudo group:
-  * ```usermod -aG sudo [username]```
+  * ```usermod -aG wheel [username]```
 
 Accounts:
 * champuser

@@ -61,7 +61,7 @@ fw01 Configuration:
 * User: vyos
 * Pass: Ch@mpl@1n!22
 
-Next, I need to add the WAN's external gateway address to the WAN adapter so it knows how to contact the internet. This address will also be the DNS server.
+Next, I need to add the WAN's external gateway address to fw01 so it knows how to contact the internet. This address will also be the DNS server.
 
 * ```set protocols static route 0.0.0.0/0 next-hop [gateway address]```
 * ```set system name-server 10.0.17.2```

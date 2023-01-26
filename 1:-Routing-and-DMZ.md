@@ -114,6 +114,16 @@ I installed the ```httpd``` service and allowed it through the firewall with:
 * ```firewall-cmd --permanent --add-service=http```
 * ```firewall-cmd --permanent --add-service=https```
 
+Don't forget to reload with ```firewall-cmd --reload```!
+
+Send traffic meant for the DMZ to fw01's WAN adapter.
+
+## Rsyslog on log01
+* yum install rsyslog
+* systemctl enable;start
+* firewall-cmd --add-port=514/tcp --permanent (same with udp)
+
+
 
 
 

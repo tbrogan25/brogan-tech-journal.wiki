@@ -3,4 +3,4 @@ In this course, I learned how to integrate PowerShell and Linux shell scripting 
 ## Topics
 * [[]]
 ## Lecture Notes
-* [[Week 1]]
+* [[Clone Existing GitHub Repository]]

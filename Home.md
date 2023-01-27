@@ -14,7 +14,7 @@
 
 ## Other
 
-* [[DevOps]]
+* [[DevOps Research]]
 * [[PC QuickHelp]]
 * [[Personal]]
 

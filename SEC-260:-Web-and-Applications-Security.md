@@ -4,6 +4,7 @@ In this course, I was introduced to the foundational technologies and security p
 ## Topics
 * [[Module 1]]
 * [[Module 2]]
+* [[Module 3]]
 
 | Hostname      | IP / Netmask  |  Description                       |
 | ------------- | ------------- | -------------                      | 

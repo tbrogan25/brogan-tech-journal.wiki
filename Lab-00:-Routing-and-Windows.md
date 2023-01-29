@@ -24,13 +24,14 @@ In this lab, I built a (virtual) small enterprise network by configuring multipl
 ### To-Do on New Machine:
 * vSphere Adapter
 * New local administrator
+* Change default/root passwords
 * Network Config
   * IP Address/Netmask
   * Gateway
   * DNS Server
 * Hostname
 * Join domain (if applicable)
-* DNS Records
+* DNS Records on DC
 
 ## pfSense Firewall
 

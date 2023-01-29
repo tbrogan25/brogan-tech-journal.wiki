@@ -20,3 +20,6 @@ Another machine on the LAN, web01, was powered on and not configured at the time
 
 Despite many efforts, including releasing the DHCP addresses from both machines, enabling static configuration on web01, and restarting the DHCP service on the firewall, wks01 still receives the same address in the range despite the fact that web01 does not have a DHCP address.
 
+![image](https://user-images.githubusercontent.com/89802481/215346750-e336c3d9-aec5-460c-bf1c-6ebe28f9bd10.png)
+
+

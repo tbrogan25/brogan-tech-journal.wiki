@@ -1,25 +1,28 @@
 # SYS-265: System Administration & Network Services II
 In this course, I engaged with the administration of distributed computing environments via [VMWare vSphere](http://vcenter02.cyber.local). Authentication, Authorization, and Accounting (AAA) systems were covered, with emphasis on using cross-platform authentication. Network services including host based firewalls, DHCP, DNS, Mail, and Web services were covered. Content included Enterprise File Services, Distributed administration of multiple systems, and network monitoring and management tools. 
 
-![image](https://user-images.githubusercontent.com/89802481/212734382-127c8c97-6636-48da-b567-8fbe02099e78.png)
-
-| Hostname      | IP / Netmask  |  Description                       |
-| ------------- | ------------- | -------------                      | 
-| fw01-timothy  | 10.0.5.2/24 (LAN), 10.0.17.117/24 (WAN)   | pfSense firewall                   |
-| ad01-timothy  | 10.0.5.5/24   | Server Core/Domain Controller      |
-| mgmt01-timothy| 10.0.5.10/24  | Server 2019; Remotely manages ad01 |
-| wks01-timothy | 10.0.5.100/24 | Windows 10 Workstation             |
-
-| Machine | Username   | Password | Type | Description | 
-| ------------- | ------------- | ------------- | ------------- | ------------- |
-| fw01-timothy  | admin  | pfsense  | Local |  |
-| wks01-timothy | timothy.brogan-loc  | ***  | Local | |
-| wks01-timothy | timothy\timothy.brogan  | ***  | Domain | Basic privileges |
-| ad01-timothy | timothy\administrator  | ***  | Domain | |
-| mgmt01-timothy | timothy\timothy.brogan-adm  | ***  | Domain | Member of 'Domain Admins' group|
-| nmon01-timothy | timothy  | ***  | Local | CentOS 7 |
-
 ## Topics
 * [[Lab 00: Routing and Windows]]
 * [[pfSense Firewall DHCP]]
 * [[Network Management with SNMP]]
+
+![image](https://user-images.githubusercontent.com/89802481/212734382-127c8c97-6636-48da-b567-8fbe02099e78.png)
+
+| Hostname      | IP / Netmask  |  Description                       |
+| ------------- | ------------- | -------------                      | 
+| fw01-timothy  | 10.0.5.2/24 (LAN), 10.0.17.117/24 (WAN)| pfSense firewall, DHCP server, SNMP server |          
+| ad01-timothy  | 10.0.5.5/24   | Server Core/Domain Controller, SNMP server |
+| mgmt01-timothy| 10.0.5.10/24  | Server 2019, Remotely manages ad01, nmon01, web01 |
+| nmon01-timothy | 10.0.5.11/24 | CentOS 7 SNMP client |
+| wks01-timothy | 10.0.5.151/24 | Windows 10 Workstation, DHCP client |
+| web01-timothy | 10.0.5.200/24 | CentOS 7 SNMP server |
+
+| Username | Password | Type | Description | Machine| 
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| admin | pfsense | Local | Local | fw01-timothy |
+| timothy.brogan-loc | *  | Local  | In disuse as wks01 is on domain | wks01-timothy |
+| timothy\timothy.brogan | * | Domain | Basic privileges | |
+| timothy\timothy.brogan-adm | * | Domain | Admin privileges, 'Domain Admins' group | web01-timothy, mgmt01-timothy |
+| timothy\administrator | * | Domain  | Admin privileges, 'Domain Admins' group | ad01-timothy |
+| timothy | * | Local | Basic privileges | web01-timothy |
+| timothy | * | Local | Basic privileges | nmon01-timothy |

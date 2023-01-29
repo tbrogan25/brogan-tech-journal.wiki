@@ -1,8 +1,14 @@
-.ssh in home dir on linux
-copy id_rsa.pub and put into Github ssh key settings
-change perms to 700 .ssh or 600 id_rsa
-git clone [ssh github link]
+## Cloning an Existing GitHub Repository
+* Access the .ssh directory within your user's home directory
+* Copy the public SSH key (```id_rsa.pub```) and input it to GitHub SSH key settings
+* Change permissions to 700 (rwx------) for the ```.ssh``` directory or 600 (rw-------) for the private SSH key (```id_rsa```)
+* Input the following command to clone the existing repository:
+  * ```git clone [SSH GitHub link]```
 
-git add .
-git commit -m "description"
-git push
+![image](https://user-images.githubusercontent.com/89802481/215356625-bb077a7a-ad02-4990-b3cf-f1e5415f78a6.png)
+
+
+To synchronize changes from the CLI to the GUI:
+* ```git add .```
+* ```git commit -m "description"```
+* ```git push```

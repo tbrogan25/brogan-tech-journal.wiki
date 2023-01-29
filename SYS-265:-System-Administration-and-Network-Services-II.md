@@ -19,7 +19,7 @@ In this course, I engaged with the administration of distributed computing envir
 
 | Username | Password | Type | Description | Machine| 
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| admin | pfsense | Local | Local | fw01-timothy |
+| admin | pfsense | Local |  | fw01-timothy |
 | timothy.brogan-loc | *  | Local  | In disuse as wks01 is on domain | wks01-timothy |
 | timothy\timothy.brogan | * | Domain | Basic privileges | |
 | timothy\timothy.brogan-adm | * | Domain | Admin privileges, 'Domain Admins' group | web01-timothy, mgmt01-timothy |

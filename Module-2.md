@@ -7,7 +7,7 @@ On CentOS, the Apache server configuration file is located at ```/etc/httpd/conf
 
 With this new configuration, I cannot access my web page from a browser because my browser assumes HTTP servers use port 80. Don't forget to save the changes with ```systemctl restart httpd```.
 
-I added the port to my firewall with: ```firewall-cmd --permanent --add-port=8008/tcp``` CHANGE PICTURE
+I added the port to my firewall with: ```firewall-cmd --permanent --add-port=8008/tcp```.
 
 
 ## Miscellaneous Commands

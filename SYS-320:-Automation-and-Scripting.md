@@ -4,8 +4,7 @@ In this course, I learned how to integrate PowerShell and Linux shell scripting 
 * [[Clone Existing GitHub Repository]]
 ## Lecture Notes
 
-| Hostname      | IP / Netmask  |  Description                       |
-
+| Hostname      | IP / Netmask  |  Description |
 | ------------- | ------------- | ------------- |
 | xubuntu-timothy  | 192.168.8.135/24 | Xubuntu VM (Joyce310-15.cyber.local) |   
 | DESKTOP-PK9D0M5| 192.168.7.79/24 | Windows 10 VM (Joyce310-15.cyber.local) |  

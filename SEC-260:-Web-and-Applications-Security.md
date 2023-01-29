@@ -7,9 +7,9 @@ In this course, I was introduced to the foundational technologies and security p
 
 | Hostname      | IP / Netmask  |  Description                       |
 | ------------- | ------------- | -------------                      | 
-|   | | CentOS 7 Apache Web Server |      
-|   | | CentOS 7 Apache Web Server |    
+| localhost | 192.168.1.31/24 | CentOS 7 Apache Web Server |      
 
 | Username | Password | Type | Description | Machine| 
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| admin | pfsense | Local |  | fw01-timothy |
+| timothy | * | Local |  | localhost |
+| root | Ch@mpl@1n!22 | Local |  | localhost |

@@ -1,128 +1,136 @@
+# Routing and DMZ
+
+## Summary
+
+In this lab, I configured multiple interconnecting networks with various devices on each: a DMZ, LAN, and WAN.
+
 ## Configuring rw01
 
-### Securing the Device
-The default account's (champuser) password needs to be changed and a new sudo account (timothy) needs to be created.
+rw01 stands for "road warrior," as it's an Ubuntu Linux machine on the WAN and will be used to test firewall defenses. After configuring rw01 to have the WAN's gateway, it should be able to access the Internet.
 
-* To change the default password:
-  * ```passwd```
+To change the hostname:
+   * ```hostnamectl set-hostname [hostname]```
 
-* To add a new user:
-  * ```adduser [username]```
+## Configuring Routing on fw01
 
-* To add a user to the sudo group:
-  * ```usermod -aG wheel [username]```
+Within vSphere, I configured three network adapters on the VyOS firewall/router: WAN, DMZ, and LAN. Consequently, routing and NAT will need to occur between them to access the Internet.
 
-Accounts:
-* champuser
-* timothy
+Within VyOS, changes are made by entering the working configuration mode, entering commands or changes, then committing them to the active configuration. See the [[VyOS]] article for more information.
 
-### Configuration
+The ```configure``` command can be used to enter Configuration Mode from Operational Mode, indicated with a ```#``` instead of the Operational Mode's ```$```. Then commit those changes to the active configuration with ```commit``` and permanently save the change with ```save```. Exit Configuration Mode with ```exit``` to re-enter Operational Mode.
 
-* To change the hostname:
-   * ```hostnamectl set-hostname [username]```
+For example, setting the hostname would look like this:
+```
+configure
+set system host-name [hostname]
+commit
+save
+exit
+```
 
-* To view networking configuration:
-  * ```ip a```
+Next, I configured each of the three network adapters to a specific network, and added a description to each. 
 
-rw01 Configuration:
-* Hostname: rw01-timothy
-* IP Address: 10.0.17.29/24
-* Gateway/DNS: 10.0.17.2/24
+```
+configure
+set interfaces ethernet [interface] description [description]
+set interfaces ethernet [interface] address [IP/MASK]
+commit
+save
+exit
+```
 
-## Configuring fw01
-Within vSphere, I configured three network adapters to the WAN, DMZ, and LAN.
+![image](https://user-images.githubusercontent.com/89802481/215352841-aa79bf3f-c7af-4efe-9408-1e5bd4eff78b.png)
 
-Within VyOS, changes are made by accessing "configure" mode, committed to the running configuration, then saved.
-* To enter configuration mode: ```configure```
-* To add a change to the running configuration: ```commit```
-* To permanently save the change: ```save```
-* To exit: ```exit```
+Now that the adapters are configured to be on the correct networks, I need to  configure the gateway and DNS server of fw01 to allow Internet access for the WAN. 10.0.17.2 is the WAN's gateway and will also act as the DNS server.
 
-### Configuration
-
-* To change fw01 hostname:
-  * ```set system host-name [username]```
-
-* To show interfaces and determine whether DHCP is set, enter configuration mode then:
-  * ```show interfaces```
-
-I added a description to each firewall's network adapter with its corresponding network. 
-
-* Add description to each adapter:
-  * ```set interfaces ethernet [adapter] description [description]```
-
-* Assign IP address to each adapter:
-  * ```set interfaces ethernet [adapter] address [address/netmask]```
-
-fw01 Configuration:
-
-![image](https://user-images.githubusercontent.com/89802481/213505063-d9e848b3-7815-4c1a-a69b-3d7920b4820a.png)
-
-* User: vyos
-* Pass: Ch@mpl@1n!22
-
-Next, I need to add the WAN's external gateway address to fw01 so it knows how to contact the internet. This address will also be the DNS server.
-
-* ```set protocols static route 0.0.0.0/0 next-hop [gateway address]```
-* ```set system name-server 10.0.17.2```
+```
+configure
+set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
+set system name-server 10.0.17.2
+commit
+save
+exit
+```
 
 ## Configuring web01
 
-This machine is in the DMZ. Use ```nmtui``` to configure network settings.
+web01 is a CentOS 7 Linux web server in the DMZ. Use ```nmtui``` to configure network settings. DMZ systems will have gateways and DNS servers of fw01's DMZ interface. However, even with this configuration, traffic will not be routed to the Internet because fw01 cannot translate the DMZ addresses to WAN addresses!
 
-web01 Configuration:
-Hostname: web01-timothy
-IP: 172.16.50.3/29
-Gateway/DNS: 172.16.50.2/29
+### NAT and DNS Forwarding on fw01
 
-I also changed the root password and added a new user account called ```timothy``` to the root group.
-* ```useradd [name]``` and ```passwd [name]```
-
-Despite all of our configuration, web01 cannot access the internet because fw01 cannot translate IP addresses from the DMZ.
-
-## Configuring fw01 for NAT
-
+To translate DMZ packets to the WAN adapter and allow Internet access:
 ```
+configure
 set nat source rule 10 description "NAT FROM DMZ to WAN"
 set nat source rule 10 outbound-interface eth0
 set nat source rule 10 source address 172.16.50.0/29
 set nat source rule 10 translation address masquerade
+commit
+save
 ```
 
-![image](https://user-images.githubusercontent.com/89802481/213515699-f5cf88b9-750b-40bc-88e6-9bdf33edc922.png)
-
-Now we can ping from web01 on the DMZ to the external internet because of NAT. 
-
-## Configuring fw01 for DNS Forwarding
-
-The following commands will forward all DNS requests from the DMZ network.
-
+To allow DNS forwarding from the DMZ:
 ```
+configure
 set service dns forwarding listen-address 172.16.50.2
 set service dns forwarding allow-from 172.16.50.0/29
 set service dns forwarding system
+commit
+save
 ```
 
-# Configuring log01
+Now I can successfully resolve names to IP addresses and access the Internet from the DMZ!
 
-I changed the root user password and created a new sudo account called ```timothy.```
+### web01 Apache
 
-Hostname: log01-timothy
-IP: 172.16.50.5/29
+Then I installed and configured Apache with the following commands:
+```
+yum install httpd
+systemctl enable httpd
+systemctl start httpd
+firewall-cmd --add-port=80/tcp --permanent
+firewall-cmd --add-port=443/tcp --permanent
+firewall-cmd --reload
+```
 
-I installed the ```httpd``` service and allowed it through the firewall with:
-* ```firewall-cmd --permanent --add-service=http```
-* ```firewall-cmd --permanent --add-service=https```
+The Apache test page will now be accessible on web01. 
 
-Don't forget to reload with ```firewall-cmd --reload```!
+## Testing web01 from rw01
 
-Send traffic meant for the DMZ to fw01's WAN adapter.
+Because rw01 is on the WAN, I need to route any traffic with a DMZ destination address to the firewall's WAN interface, not the WAN's gateway and out to the public Internet. A static route will make this possible: anything addressed to the 172.16.50.0/29 network will go through the 10.0.17.129 adapter.
 
-## Rsyslog on log01
-* yum install rsyslog
-* systemctl enable;start
-* firewall-cmd --add-port=514/tcp --permanent (same with udp)
+![image](https://user-images.githubusercontent.com/89802481/215354374-f74f1abf-3b85-40e0-a9db-935f49d446bc.png)
 
+
+## Configuring log01
+
+log01 is a CentOS 7 log server on the DMZ that will receive syslog traffic from fw01 and web01. After configuring network settings with ```nmtui```, install and configure rsyslog:
+```
+yum install rsyslog
+systemctl enable rsyslog
+systemctl start rsyslog
+firewall-cmd --add-port=514/udp --permanent
+firewall-cmd --add-port=514/tcp --permanent
+```
+The ```/etc/rsyslog.conf``` file needs to be modified to receive syslog messages over TCP and UDP ports 514. Uncomment the below lines and restart the service with ```systemctl restart rsyslog```.
+
+![image](https://user-images.githubusercontent.com/89802481/215354564-ad5328fe-ebc4-4a51-9601-69206c38bc97.png)
+
+## Configure rsyslog client on web01
+
+Install rsyslog on web01 and create the file: ```/etc/rsyslog.d/sec350.conf```, then restart rsyslog. Enter the following lines into sec350.conf:
+```
+user.notice @172.16.50.5
+```
+This line indicates that UDP log packets will be sent to the given address, the remote Syslog server.
+
+To test the successful receipt of syslog packets to log01 from web01, listen to the ```/var/log/messages``` file on log01 with:
+* ```tail -f /var/log/messages```
+
+Then on web01, send a syslog message with:
+* ```logger -t test [test message]```
+
+![image](https://user-images.githubusercontent.com/89802481/215354828-b56a0a37-12bf-4e33-8e9f-74edd7e3224d.png)
 
 
 

@@ -9,6 +9,9 @@
 
 
 To synchronize changes from the CLI to the GUI:
-* ```git add .```
-* ```git commit -m "description"```
-* ```git push```
+* Add the changes to the staging area:
+  * ```git add .```
+* Commit the changes for pushing:
+  * ```git commit -m "description"```
+* Push the changes to the active/running configuration:
+  * ```git push``` the changes 

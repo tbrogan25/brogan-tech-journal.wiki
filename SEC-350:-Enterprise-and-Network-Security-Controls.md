@@ -13,19 +13,19 @@ In this course, I examined network-based threats, whether originating from the I
 | Hostname      | IP / Netmask  |  Description                       |
 | ------------- | ------------- | -------------                      | 
 | fw01-timothy (eth0)  | 10.0.17.129/24 | VyOS Firewall WAN Adapter |
-| fw01-timothy (eth1)  | 172.16.50.2/29 | VyOS Firewall DMZ Adapter |   
-| fw01-timothy (eth2)  | 172.16.150.2/24 | VyOS Firewall LAN Adapter |  
-| web01-timothy | 172.16.50.3/29 | CentOS 7 on DMZ  |  
-| log01-timothy | 172.16.50.5/29 | CentOS 7 on DMZ  |   
 | rw01-timothy | 10.0.17.29/24 | Ubuntu Linux on WAN |  
-| mgmt01-timothy | 172.16.150.10/29 | xubuntu on LAN  |  
+| fw01-timothy (eth1)  | 172.16.50.2/29 | VyOS Firewall DMZ Adapter |  
+| web01-timothy | 172.16.50.3/29 | CentOS 7 on DMZ  |  
+| log01-timothy | 172.16.50.5/29 | CentOS 7 on DMZ  |    
+| fw01-timothy (eth2)  | 172.16.150.2/24 | VyOS Firewall LAN Adapter |  
+| mgmt01-timothy | 172.16.150.10/24 | xubuntu on LAN  |  
 
 | Username | Password | Type | Description | Machine| 
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | vyos | Ch@mpl@1n!22 | Local |  | fw01-timothy |
 | timothy / root | * | Local |  | web01-timothy |
-| timothy / root | * | Local |  | log01-timothy |
+| timothy / root / champuser | * | Local |  | log01-timothy |
 | timothy / root| * | Local |  | rw01-timothy |
-| timothy / root| * | Local |  | mgmt01-timothy |
+| timothy / champuser | * | Local |  | mgmt01-timothy |
 
            

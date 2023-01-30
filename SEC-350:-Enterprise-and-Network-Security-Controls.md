@@ -22,7 +22,7 @@ In this course, I examined network-based threats, whether originating from the I
 
 | Username | Password | Type | Description | Machine| 
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| vyos | Ch@mpl@1n!22 | Local |  | fw01-timothy |
+| vyos | * | Local |  | fw01-timothy |
 | timothy / root | * | Local |  | web01-timothy |
 | timothy / root / champuser | * | Local |  | log01-timothy |
 | timothy / root| * | Local |  | rw01-timothy |

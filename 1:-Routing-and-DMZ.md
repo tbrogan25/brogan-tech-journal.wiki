@@ -127,7 +127,7 @@ This line indicates that UDP log packets will be sent to the given address, the 
 To test the successful receipt of syslog packets to log01 from web01, listen to the ```/var/log/messages``` file on log01 with:
 * ```tail -f /var/log/messages```
 
-Then on web01, send a syslog message with:
+Then on web01, write a log to your machine which will in turn be sent to log01 via syslog with:
 * ```logger -t test [test message]```
 
 ![image](https://user-images.githubusercontent.com/89802481/215354828-b56a0a37-12bf-4e33-8e9f-74edd7e3224d.png)

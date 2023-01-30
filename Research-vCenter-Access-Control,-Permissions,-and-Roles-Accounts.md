@@ -1,3 +1,5 @@
+![image](https://user-images.githubusercontent.com/89802481/215215141-411642fc-b891-4d50-a1eb-1d2598d3cea6.png)
+
 ## [ESXi v. vCenter v. vSphere](https://www.nakivo.com/blog/vmware-esxi-vs-vsphere-vs-vcenter-key-differences/#:~:text=vSphere%20is%20an%20industry%2Dlevel,with%20just%20a%20few%20clicks.)
 * vSphere is a virtualization platform created for supporting large enterprise environments, such as hundreds of VMs. 
 * vCenter is a centralized management platform made to manage the aforementioned vSphere environments all at once, allowing the assignment of custom roles, permissions, users, and new VMs.

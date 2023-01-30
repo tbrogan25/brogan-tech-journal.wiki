@@ -26,6 +26,6 @@ In this course, I examined network-based threats, whether originating from the I
 | timothy / root | * | Local |  | web01-timothy |
 | timothy / root / champuser | * | Local |  | log01-timothy |
 | timothy / root| * | Local |  | rw01-timothy |
-| timothy / champuser | * | Local |  | mgmt01-timothy |
+| timothy / champuser | * | Local | 'sudo' group | mgmt01-timothy |
 
            

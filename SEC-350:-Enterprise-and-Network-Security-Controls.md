@@ -18,6 +18,7 @@ In this course, I examined network-based threats, whether originating from the I
 | web01-timothy | 172.16.50.3/29 | CentOS 7 on DMZ  |  
 | log01-timothy | 172.16.50.5/29 | CentOS 7 on DMZ  |   
 | rw01-timothy | 10.0.17.29/24 | Ubuntu Linux on WAN |  
+| mgmt01-timothy | 172.16.150.10/29 | xubuntu on LAN  |  
 
 | Username | Password | Type | Description | Machine| 
 | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -25,5 +26,6 @@ In this course, I examined network-based threats, whether originating from the I
 | timothy / root | * | Local |  | web01-timothy |
 | timothy / root | * | Local |  | log01-timothy |
 | timothy / root| * | Local |  | rw01-timothy |
+| timothy / root| * | Local |  | mgmt01-timothy |
 
            

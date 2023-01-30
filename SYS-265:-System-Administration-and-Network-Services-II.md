@@ -26,4 +26,4 @@ In this course, I engaged with the administration of distributed computing envir
 | timothy\timothy.brogan-adm | * | Domain | Admin privileges, 'Domain Admins' group | web01-timothy, mgmt01-timothy |
 | timothy\administrator | * | Domain  | Admin privileges, 'Domain Admins' group | ad01-timothy |
 | timothy | * | Local | Basic privileges | web01-timothy |
-| timothy | * | Local | Basic privileges | nmon01-timothy |
+| timothy / root | * | Local | Basic privileges | nmon01-timothy |

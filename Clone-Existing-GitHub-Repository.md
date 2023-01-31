@@ -1,5 +1,5 @@
 ## Cloning an Existing GitHub Repository
-* Access the .ssh directory within your user's home directory
+* Access the ```.ssh``` directory within your user's home directory
 * Copy the public SSH key (```id_rsa.pub```) and input it to GitHub SSH key settings
 * Change permissions to 700 (rwx------) for the ```.ssh``` directory or 600 (rw-------) for the private SSH key (```id_rsa```)
 * Input the following command to clone the existing repository:

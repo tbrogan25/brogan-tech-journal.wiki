@@ -14,6 +14,7 @@
   * How does the vCenter server work? Where is it physically, an ESXi host?
   * How does DevTest environment differ from final environment?
   * Estimated final environment: How many VMs?
+  * Network map: Why do the subnets exist? For what purpose?
 
 * Cyber.local Documentation: https://greenmountaincyber.com/docs/projects/rangecontrol/getting-started/
   * Re: Building the vCenter environment and learning how to use the modules

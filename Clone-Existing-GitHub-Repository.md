@@ -1,5 +1,4 @@
 ## Cloning an Existing GitHub Repository
-* **Ensure you are logged into the ```git``` user**
 * If the ```.ssh``` directory does not exist: ```mkdir /home/timothy/.ssh```
 * To generate an SSH key pair: ```ssh-keygen -t rsa```
 * Access the ```.ssh``` directory within your user's home directory

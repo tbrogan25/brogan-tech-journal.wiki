@@ -19,8 +19,10 @@ In this course, I examined network-based threats, whether originating from the I
 | web01-timothy | 172.16.50.3/29 | CentOS 7 on DMZ  |  
 | log01-timothy | 172.16.50.5/29 | RETIRED CentOS 7 on DMZ  |    
 | fw01-timothy (eth2)  | 172.16.150.2/24 | VyOS Firewall LAN Adapter |  
+| fw-mgmt-timothy (eth0)  | 172.16.150.3/24 | VyOS Firewall LAN Adapter |
 | mgmt01-timothy | 172.16.150.10/24 | xubuntu on LAN  |  
 | wks01-timothy | 172.16.150.50/24 | Windows 10 on LAN  |  
+| fw-mgmt-timothy (eth1)  | 172.16.200.2/28 | VyOS Firewall MGMT Adapter |
 
 | Username | Password | Type | Description | Machine| 
 | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -30,5 +32,7 @@ In this course, I examined network-based threats, whether originating from the I
 | timothy / root| * | Local |  | rw01-timothy |
 | timothy / champuser | * | Local | 'sudo' group | mgmt01-timothy |
 | timothy | * | Local |  | wks01-timothy |
+| vyos | * | Local |  | fw-mgmt-timothy |
+
 
            

@@ -23,6 +23,7 @@ In this course, I examined network-based threats, whether originating from the I
 | mgmt01-timothy | 172.16.150.10/24 | xubuntu on LAN  |  
 | wks01-timothy | 172.16.150.50/24 | Windows 10 on LAN  |  
 | fw-mgmt-timothy (eth1)  | 172.16.200.2/28 | VyOS Firewall MGMT Adapter |
+| wazuh-timothy | 172.16.200.10/28 | Ubuntu on MGMT |
 | mgmt02-timothy | 172.16.200.11/28 | Windows Server 2016 on MGMT |
 
 | Username | Password | Type | Description | Machine| 
@@ -35,6 +36,7 @@ In this course, I examined network-based threats, whether originating from the I
 | timothy | * | Local |  | wks01-timothy |
 | vyos | * | Local |  | fw-mgmt-timothy |
 | timothy / Administrator | * | Local |  | mgmt02-timothy |
+| timothy / champuser | * | Local | 'sudo' group | log02-timothy |
 
 
            

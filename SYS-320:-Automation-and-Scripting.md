@@ -13,5 +13,4 @@ In this course, I learned how to integrate PowerShell and Linux shell scripting 
 | Username | Password | Type | Description | Machine| 
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 |timothy| * | Local |  | xubuntu-timothy |
-|git| * | Local |  | xubuntu-timothy |
 |champuser| Ch@mpl@1n!22 | Local |  | DESKTOP-PK9D0M5 |

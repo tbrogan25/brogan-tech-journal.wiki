@@ -68,3 +68,11 @@ commit
 save
 ```
 
+To change a VyOS user password:
+```
+configure
+set system login user [username] authentication plaintext-password [password]
+commit
+save
+```
+

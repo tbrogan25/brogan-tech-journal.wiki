@@ -3,6 +3,7 @@
      * [[Research vCenter Access Control, Permissions, and Roles/Accounts]]
        * https://docs.vmware.com/
      * [[NAS for DevTest Environment]]  
+     * [[Environment Checklist]]
        
 * Questions for Erik:
   * What is a summary of the vCenter architecture? Multiple VMs for each ESXi machine?

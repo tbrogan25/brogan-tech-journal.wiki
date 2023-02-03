@@ -4,7 +4,7 @@
        * https://docs.vmware.com/
      * [[NAS for DevTest Environment]]  
        
-* Questions:
+* Questions for Erik:
   * What is a summary of the vCenter architecture? Multiple VMs for each ESXi machine?
      * ESXi Hypervisor on two NUCs; One hosts vCenter Server
      * Synology NAS

@@ -7,6 +7,8 @@ In this course, I examined network-based threats, whether originating from the I
 * [[2.1: Standardizing on Time]]
 * [[2.2: Syslog Organization on log01]]
 * [[3.1: Segmentation]]
+* [[3.2: Wazuh]]
+
 ### [[Lecture Notes]]
 
 <!-- ![image](https://user-images.githubusercontent.com/89802481/215350947-fceaf892-9d07-406c-aa86-bf66b327768a.png) -->

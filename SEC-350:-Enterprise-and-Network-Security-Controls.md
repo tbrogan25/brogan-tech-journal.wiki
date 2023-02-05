@@ -40,7 +40,7 @@ In this course, I examined network-based threats, whether originating from the I
 | vyos | * | Local |  | fw-mgmt-timothy |
 | timothy / Administrator | * | Local |  | mgmt02-timothy |
 | timothy / champuser | * | Local | 'sudo' group | log02-timothy |
-| timothy / champuser | * | Local | 'sudo' group | wazuh-timothy |
+| timothy / champuser / root | * | Local | 'sudo' group | wazuh-timothy |
 
 
            

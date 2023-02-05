@@ -12,7 +12,7 @@ Because asymmetric encryption is too slow and symmetric encryption needs more se
 
 TLS uses asymmetric encryption to initiate a tunnel/session and then, within the secured tunnel, send a sole symmetric key to encrypt and decrypt any further data.
 
-1. Server sends a copy of its asymmetric public key
+1. Server sends a copy of its asymmetric public key (with a digital certificate from a CA)
 2. Client encrypts symmetric session key with the asymmetric public key, then sends to server
 3. Server decrypts the encrypted session key using its asymmetric private key 
 4. Server and client now encrypt and decrypt all data with the symmetric session key

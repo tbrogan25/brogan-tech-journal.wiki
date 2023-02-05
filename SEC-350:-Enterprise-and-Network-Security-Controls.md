@@ -9,7 +9,8 @@ In this course, I examined network-based threats, whether originating from the I
 * [[3.1: Segmentation]]
 ### [[Lecture Notes]]
 
-![image](https://user-images.githubusercontent.com/89802481/215350947-fceaf892-9d07-406c-aa86-bf66b327768a.png)
+<!-- ![image](https://user-images.githubusercontent.com/89802481/215350947-fceaf892-9d07-406c-aa86-bf66b327768a.png) -->
+![Brogan_SEC350_Diagram_1 drawio](https://user-images.githubusercontent.com/89802481/216840850-1e985fcc-7b0c-42e8-80ea-46f8e60a0602.png)
 
 | Hostname      | IP / Netmask  |  Description                       |
 | ------------- | ------------- | -------------                      | 

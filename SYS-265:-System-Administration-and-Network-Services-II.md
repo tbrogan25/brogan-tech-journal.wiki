@@ -16,8 +16,10 @@ In this course, I engaged with the administration of distributed computing envir
 | ad01-timothy  | 10.0.5.5/24   | Server Core/Domain Controller, SNMP server |
 | mgmt01-timothy| 10.0.5.10/24  | Server 2019, Remotely manages ad01, nmon01, web01 |
 | nmon01-timothy | 10.0.5.11/24 | CentOS 7 SNMP client |
+| docker01-timothy | 10.0.5.12/24 | Ubuntu Docker system |
 | wks01-timothy | 10.0.5.151/24 | Windows 10 Workstation, DHCP client |
 | web01-timothy | 10.0.5.200/24 | CentOS 7 SNMP server |
+
 
 | Username | Password | Type | Description | Machine| 
 | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -28,3 +30,4 @@ In this course, I engaged with the administration of distributed computing envir
 | timothy\administrator | * | Domain  | Admin privileges, 'Domain Admins' group | ad01-timothy |
 | timothy | * | Local | Basic privileges | web01-timothy |
 | timothy / root | * | Local | Basic privileges | nmon01-timothy |
+| timothy / root /champuser | * | Local | 'sudo' group | docker01-timothy |

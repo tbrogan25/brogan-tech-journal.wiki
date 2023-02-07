@@ -89,6 +89,8 @@ Use the following command to view currently installed container images:
 
 ![image](https://user-images.githubusercontent.com/89802481/217153053-79223232-b92d-418f-ac79-3de781deb828.png)
 
+Docker, because it uses containers, shares the main host OS's kernel. On the other hand, virtualization utilizes different kernels.
+
 
 
 

@@ -64,6 +64,37 @@ To check if I am about to install from the Docker repo:
 
 Notice that docker-ce is *not* installed, however the candidate for installation is from the right place.
 
+Install Docker with:
+* ``sudo apt install docker-ce``
+
+![image](https://user-images.githubusercontent.com/89802481/217148004-dd3b62d7-1e6f-4e18-903f-87cd22a7507b.png)
+
+Because no users can access Docker or use the ``docker`` command without being in the ``docker`` group, I need to add my named admin user to this group.
+* ``usermod -aG docker [user]``
+
+![image](https://user-images.githubusercontent.com/89802481/217148842-81cefb87-7af4-4122-a484-5806e6ea3c93.png)
+
+### Docker Compose
+
+For applications depending on several services, orchestrating all the containers to start up, communicate, and shut down together can quickly become unwieldy. Docker Compose is a tool that allows you to run multi-container application environments based on definitions set in a YAML file.
+
+Install Docker Compose, set the correct permissions, and verify the installations with the following commands:
+* ``sudo curl -L "https://github.com/docker/compose/releases/download/1.29.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose``
+* ``docker-compose --version``
+
+![image](https://user-images.githubusercontent.com/89802481/217151901-409e8a8d-0f4b-496c-b723-ade916970a81.png)
+
+Use the following command to view currently installed container images:
+* ``docker images``
+
+![image](https://user-images.githubusercontent.com/89802481/217153053-79223232-b92d-418f-ac79-3de781deb828.png)
+
+
+
+
+
+
+
 
 
 

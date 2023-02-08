@@ -89,10 +89,59 @@ Use the following command to view currently installed container images:
 
 ![image](https://user-images.githubusercontent.com/89802481/217153053-79223232-b92d-418f-ac79-3de781deb828.png)
 
-Docker, because it uses containers, shares the main host OS's kernel. On the other hand, virtualization utilizes different kernels.
+Docker, because it uses containers, shares the main host OS's kernel. On the other hand, virtualization utilizes different kernels. Packet forwarding is configured between Docker containers and the host OS, meaning that traffic sent to a specific port on the host OS will be sent to port 50000/tcp where the container is listening. This initial port needs to be added to the firewall.
 
+The ``docker ps`` command lists open containers.
 
+![image](https://user-images.githubusercontent.com/89802481/217332771-a2c600dd-5546-4b54-8e71-4c624f81dad2.png)
 
+## Wordpress in Docker Container
+
+I can use Docker Compose to easily run WordPress in an isolated environment built with Docker containers. First I need to create an empty directory where a ``.yml`` file will be stored and edited to start the Wordpress blog. 
+
+After creating a new directory, paste the following into the newly-created ``docker-compose.yml`` file:
+
+```
+services:
+  db:
+    # We use a mariadb image which supports both amd64 & arm64 architecture
+    image: mariadb:10.6.4-focal
+    # If you really want to use MySQL, uncomment the following line
+    #image: mysql:8.0.27
+    command: '--default-authentication-plugin=mysql_native_password'
+    volumes:
+      - db_data:/var/lib/mysql
+    restart: always
+    environment:
+      - MYSQL_ROOT_PASSWORD=somewordpress
+      - MYSQL_DATABASE=wordpress
+      - MYSQL_USER=wordpress
+      - MYSQL_PASSWORD=wordpress
+    expose:
+      - 3306
+      - 33060
+  wordpress:
+    image: wordpress:latest
+    volumes:
+      - wp_data:/var/www/html
+    ports:
+      - 80:80
+    restart: always
+    environment:
+      - WORDPRESS_DB_HOST=db
+      - WORDPRESS_DB_USER=wordpress
+      - WORDPRESS_DB_PASSWORD=wordpress
+      - WORDPRESS_DB_NAME=wordpress
+volumes:
+  db_data:
+  wp_data:
+```
+
+Next run ``docker-compose up -d`` to pull the necessary images and start the containers.
+
+![image](https://user-images.githubusercontent.com/89802481/217336673-b59802f4-dd73-45e4-aed1-9afef96fe1d1.png)
+
+Then access the Wordpress installation on the browser via port 8000. Note that this might take a few minutes to initialize.
 
 
 

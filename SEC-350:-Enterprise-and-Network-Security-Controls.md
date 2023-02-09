@@ -8,6 +8,7 @@ In this course, I examined network-based threats, whether originating from the I
 * [[2.2: Syslog Organization on log01]]
 * [[3.1: Segmentation]]
 * [[3.2: Wazuh]]
+* [[4.1: Network Firewalls]]
 
 ### [[Lecture Notes]]
 

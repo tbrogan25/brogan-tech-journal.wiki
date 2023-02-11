@@ -2,7 +2,7 @@
 
 ## Summary
 
-In this lab, I
+In this lab, I experimented with and configured Docker to host a WordPress site within a container and a mySQL database in another container.
 
 ## Configuring Ubuntu
 To add a new user:

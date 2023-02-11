@@ -141,7 +141,10 @@ Next run ``docker-compose up -d`` to pull the necessary images and start the con
 
 ![image](https://user-images.githubusercontent.com/89802481/217336673-b59802f4-dd73-45e4-aed1-9afef96fe1d1.png)
 
-Then access the Wordpress installation on the browser via port 8000. Note that this might take a few minutes to initialize.
+Then access the WordPress installation on the browser via port 80. Note that this might take a few minutes to initialize. Quickly configure your account and a web page.
+
+![image](https://user-images.githubusercontent.com/89802481/218283266-b91e29c8-651b-4dbc-8e47-37d3f374bb25.png)
+
 
 
 

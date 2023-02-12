@@ -1,6 +1,10 @@
 # Docker Project 
 
+
 [Video Link](https://drive.google.com/file/d/1wT9HmirbDr4U8tYrFsp1EW4eM_lQKHmM/view?usp=share_link)
+
+### Note:
+My roommate was gaming (yelling) at the time of recording so I am muted. I explain everything through text
 
 ## Summary
 

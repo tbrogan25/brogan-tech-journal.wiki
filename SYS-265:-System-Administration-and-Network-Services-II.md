@@ -8,6 +8,7 @@ In this course, I engaged with the administration of distributed computing envir
 * [[Cacti on nmon01]]
 * [[Docker]]
 * [[Docker Project]]
+* [[Git and Linux SSH Script]]
 
 ![image](https://user-images.githubusercontent.com/89802481/212734382-127c8c97-6636-48da-b567-8fbe02099e78.png)
 

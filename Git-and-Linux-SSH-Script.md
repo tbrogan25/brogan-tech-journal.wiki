@@ -2,9 +2,9 @@
 
 ## Summary
 
-In this lab, I
+In this lab, I cloned my GitHub repository to both web01 and docker01, committing various pushes on both and pulling the results to the respective machine. I then accessed docker01 from web01 using SSH keys.
 
-## Install Git
+## Getting Acquainted with Git
 
 Install Git on docker01 (Ubuntu) with:
 
@@ -30,10 +30,17 @@ Recover deleted files in local Git repository:
 
 ![image](https://user-images.githubusercontent.com/89802481/218513616-113647a8-507c-4c31-8aa6-45c24e39e316.png)
 
-## SSH Key Pair Generation
+
+
+## Hardening SSH
+
+I created an RSA keypair on web01 and added the public key (id_rsa.pub) to my GitHub repository, meaning that docker01 could also access this public key when pulling the GitHub repo.
 
 ![image](https://user-images.githubusercontent.com/89802481/218521068-2081b097-0d53-4693-80ec-9ec277b33459.png)
 
+I then created a Bash script on docker01 that creates a specified user which could only login via an RSA private key. Once such a user was created using this script, I could access the user account on docker01 from web01 without entering a password. This is because web01 had access to both the public and private SSH keys while docker01 could only access the public key, creating an authenticated encryption tunnel. Web01 could log into the docker01 user account as it had the private key that was needed for authentication. 
+
+Because web01 created the key pair, any host that has access to the public key could encrypt data with it but could only decrypt with the corresponding private key. This provides authentication for communication; if data encrypted with a public key is decrypted, then the recipient will surely have the private key. 
 
 
 
@@ -42,6 +49,9 @@ Recover deleted files in local Git repository:
 
 
 
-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
+
+
+
+
 
 

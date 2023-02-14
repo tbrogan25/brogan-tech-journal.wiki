@@ -5,13 +5,13 @@
 
 ### Steps
 1. On the web server:
-  a. Move the certificate to the ``/etc/pki/tls/certs`` directory
-  b. Move the private key to the ``/etc/pki/tls/private`` directory
+   - Move the certificate to the ``/etc/pki/tls/certs`` directory
+   - Move the private key to the ``/etc/pki/tls/private`` directory
 2. Install ``mod-ssl`` with:
-  a. ``yum -y install mod_ssl``
+   - ``yum -y install mod_ssl``
 3. Update ``/etc/httpd/conf.d/ssl.conf``
-  a. Add the certificate file path to the ``SSLCertificateFile`` field
-  b. Add the private key file path to the ``SSLCertificateKeyFile`` field
+   - Add the certificate file path to the ``SSLCertificateFile`` field
+   - Add the private key file path to the ``SSLCertificateKeyFile`` field
 4. Update the firewall to include port 443
 5. Restart httpd.service
 6. Success

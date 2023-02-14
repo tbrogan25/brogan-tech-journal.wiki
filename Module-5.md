@@ -30,3 +30,5 @@ systemctl start httpd
 ```
 
 According to the forum, this trouble occurred because SELinux (an advanced access control mechanism) was not allowing Apache to connect on port 443. I had to allow more permissive permissions.
+
+![image](https://user-images.githubusercontent.com/89802481/218832765-839b9bcf-e935-44c9-a181-f002699046cd.png)

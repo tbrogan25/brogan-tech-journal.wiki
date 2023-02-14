@@ -17,6 +17,9 @@
 6. Success
 
 ### Troubles
+
+![image](https://user-images.githubusercontent.com/89802481/218832253-7116976f-6e3d-407e-ab2e-a3c9a3c706a5.png)
+
 I had trouble starting httpd after the above steps. I eventually found success with the following [commands](https://unix.stackexchange.com/questions/377903/can-not-restart-the-httpd-service):
 ```
 getenforce

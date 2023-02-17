@@ -15,7 +15,7 @@ TLS uses asymmetric encryption to initiate a tunnel/session and then, within the
 1. Server sends a copy of its asymmetric public key (with a digital certificate from a CA)
 2. Client encrypts symmetric session key with the asymmetric public key, then sends to server
 3. Server decrypts the encrypted session key using its asymmetric private key 
-4. Server and client now encrypt and decrypt all data with the symmetric session key
+4. Server and client now encrypt and decrypt all data with the symmetric session key ALONE, and NOT using the asymmetric keys to encrypt any further communications
 
 ## Certificate Authorities
 With TLS, a client communicating with a server needs to know the trustworthiness of a site. This is done by correlating the owner of public key with a digital certificate issued by a Certificate Authority. Thus the client knows to trust the server or site.

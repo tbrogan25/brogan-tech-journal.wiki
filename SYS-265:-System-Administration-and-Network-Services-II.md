@@ -9,6 +9,7 @@ In this course, I engaged with the administration of distributed computing envir
 * [[Docker]]
 * [[Docker Project]]
 * [[Git and Linux SSH Script]]
+* [[Automation and Scripting]]
 
 ![image](https://user-images.githubusercontent.com/89802481/212734382-127c8c97-6636-48da-b567-8fbe02099e78.png)
 
@@ -17,10 +18,13 @@ In this course, I engaged with the administration of distributed computing envir
 | fw01-timothy  | 10.0.5.2/24 (LAN), 10.0.17.117/24 (WAN)| pfSense firewall, DHCP server, SNMP server |          
 | ad01-timothy  | 10.0.5.5/24   | Server Core/Domain Controller, SNMP server |
 | mgmt01-timothy| 10.0.5.10/24  | Server 2019, Remotely manages ad01, nmon01, web01 |
-| nmon01-timothy | 10.0.5.11/24 | CentOS 7 SNMP client |
-| docker01-timothy | 10.0.5.12/24 | Ubuntu Docker system |
+| nmon01-timothy (RETIRED) | 10.0.5.11/24 | CentOS 7 SNMP client |
+| docker01-timothy (RETIRED) | 10.0.5.12/24 | Ubuntu Docker system |
 | wks01-timothy | 10.0.5.151/24 | Windows 10 Workstation, DHCP client |
-| web01-timothy | 10.0.5.200/24 | CentOS 7 SNMP server |
+| web01-timothy (RETIRED)| 10.0.5.200/24 | CentOS 7 SNMP server |
+| controller-timothy | 10.0.5.90/24 | Ubuntu |
+| ansible01-timothy | 10.0.5.91/24 | CentOS 7 |
+| ansible02-timothy | 10.0.5.92/24 | Rocky Linux |
 
 
 | Username | Password | Type | Description | Machine| 

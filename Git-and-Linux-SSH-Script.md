@@ -38,7 +38,7 @@ I created an RSA keypair on web01 and added the public key (id_rsa.pub) to my Gi
 
 ![image](https://user-images.githubusercontent.com/89802481/218521068-2081b097-0d53-4693-80ec-9ec277b33459.png)
 
-I then created a Bash script on docker01 that creates a specified user which could only login via an RSA private key. Once such a user was created using this script, I could access the user account on docker01 from web01 without entering a password. This is because web01 had access to both the public and private SSH keys while docker01 could only access the public key, creating an authenticated encryption tunnel. Web01 could log into the docker01 user account as it had the private key that was needed for authentication. 
+I then created a Bash script on docker01 that creates a specified passwordless user which could only be logged in to via a corresponding RSA private key. Once such a user was created using this script, I could access the user account on docker01 from web01 without entering a password. This is because web01 had access to both the public and corresponding private SSH keys while docker01 could only access the public key, creating an authenticated encryption tunnel. Web01 could log into the docker01 user account as it had the private key that was needed for authentication. 
 
 Because web01 created the key pair, any host that has access to the public key could encrypt data with it but could only decrypt with the corresponding private key. This provides authentication for communication; if data encrypted with a public key is decrypted, then the recipient will surely have the private key. 
 

@@ -9,7 +9,7 @@ In this course, I engaged with the administration of distributed computing envir
 * [[Docker]]
 * [[Docker Project]]
 * [[Git and Linux SSH Script]]
-* [[Automation and Scripting]]
+* [[Automation with Ansible]]
 
 ![image](https://user-images.githubusercontent.com/89802481/212734382-127c8c97-6636-48da-b567-8fbe02099e78.png)
 

@@ -18,4 +18,4 @@ In this course, I was introduced to the foundational technologies and security p
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | timothy | * | Local |  | localhost |
 | root | Ch@mpl@1n!22 | Local |  | localhost |
-| timothy / root | * | | tbrogan |    
+| timothy / root | * | Local | | tbrogan |

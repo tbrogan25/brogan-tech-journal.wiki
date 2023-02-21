@@ -12,10 +12,11 @@ In this course, I was introduced to the foundational technologies and security p
 | Hostname      | IP / Netmask  |  Description                       |
 | ------------- | ------------- | -------------                      | 
 | localhost | 192.168.1.31/24 | CentOS 7 Apache Web Server |  
-| tbrogan | 192.168.1.43/24 | Kali Linux |        
+| tbrogan | 192.168.1.43/24 | Kali Linux |
+| DESKTOP-31SCAGS | 192.168.1.33/24 | Windows 10 |            
 
 | Username | Password | Type | Description | Machine| 
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | timothy | * | Local |  | localhost |
 | root | Ch@mpl@1n!22 | Local |  | localhost |
-| timothy / root | * | Local | | tbrogan |
+| champuser| * | 2616 | | DESKTOP-31SCAGS |

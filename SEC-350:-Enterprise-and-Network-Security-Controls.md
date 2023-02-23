@@ -10,6 +10,7 @@ In this course, I examined network-based threats, whether originating from the I
 * [[3.2: Wazuh]]
 * [[4.1: Network Firewalls]]
 * [[5.1: Wazuh WAF]]
+* [[Project 1: OSQuery]]
 
 ### [[Lecture Notes]]
 

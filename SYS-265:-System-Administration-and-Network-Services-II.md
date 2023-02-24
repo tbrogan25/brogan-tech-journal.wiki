@@ -37,6 +37,6 @@ In this course, I engaged with the administration of distributed computing envir
 | timothy (RETIRED) | * | Local | Basic privileges | web01-timothy |
 | timothy / root (RETIRED) | * | Local | Basic privileges | nmon01-timothy |
 | timothy / root /champuser (RETIRED) | * | Local | 'sudo' group | docker01-timothy |
-| timothy / deployer | * | Local | 'sudo' group | controller-timothy |
-| deployer | * | Local | 'sudo' group | ansible01-timothy |
-| deployer | * | Local | 'sudo' group | ansible02-timothy |
+| timothy / deployer / root | * | Local | 'sudo' group | controller-timothy |
+| deployer | * | Local | 'wheel' group | ansible01-timothy |
+| deployer | * | Local | 'wheel' group | ansible02-timothy |

@@ -24,6 +24,7 @@ In this course, I examined network-based threats, whether originating from the I
 | rw01-timothy | 10.0.17.29/24 | Ubuntu Linux on WAN |  
 | fw01-timothy (eth1)  | 172.16.50.2/29 | VyOS Firewall DMZ Adapter |  
 | web01-timothy | 172.16.50.3/29 | CentOS 7 on DMZ  |  
+| jump-timothy | 172.16.50.4/29 | CentOS 7 on DMZ  | 
 | log01-timothy (RETIRED) | 172.16.50.5/29 | CentOS 7 on DMZ  |    
 | fw01-timothy (eth2)  | 172.16.150.2/24 | VyOS Firewall LAN Adapter |  
 | fw-mgmt-timothy (eth0)  | 172.16.150.3/24 | VyOS Firewall LAN Adapter |
@@ -45,6 +46,6 @@ In this course, I examined network-based threats, whether originating from the I
 | timothy / Administrator | * | Local |  | mgmt02-timothy |
 | timothy / champuser | * | Local | 'sudo' group | log02-timothy |
 | timothy / champuser / root | * | Local | 'sudo' group | wazuh-timothy |
-
+| timothy / champuser / root | * | Local | 'sudo' group | jump-timothy |
 
            

@@ -42,3 +42,9 @@ search timothy.local
 
 ![image](https://user-images.githubusercontent.com/89802481/221246157-30163a6f-7e9d-4cdc-915a-0186cb0ebc93.png)
 
+https://galaxy.ansible.com/bertvv/httpd
+https://www.ssh.com/academy/ssh/copy-id
+https://unix.stackexchange.com/questions/371264/proper-dns-suffix-setup-ubuntu-17-04
+https://www.how2shout.com/linux/how-to-set-dns-nameserver-on-ubuntu-22-04-lts-jammy/
+https://gridscale.io/en/community/tutorials/hostname-fqdn-ubuntu/
+https://www.saotn.org/manually-install-openssh-in-windows-server/

@@ -21,6 +21,8 @@ In this course, I engaged with the administration of distributed computing envir
 | mgmt01-timothy| 10.0.5.10/24  | Server 2019, Remotely manages ad01, nmon01, web01 |
 | nmon01-timothy (RETIRED) | 10.0.5.11/24 | CentOS 7 SNMP client |
 | docker01-timothy (RETIRED) | 10.0.5.12/24 | Ubuntu Docker system |
+| dfs01-timothy | 10.0.5.11/24 | Windows Server Core 2019 |
+| dfs02-timothy | 10.0.5.12/24 | Windows Server Core 2019 |
 | controller-timothy | 10.0.5.90/24 | Ubuntu |
 | ansible01-timothy | 10.0.5.91/24 | CentOS 7 |
 | ansible02-timothy | 10.0.5.92/24 | Rocky Linux |
@@ -41,3 +43,5 @@ In this course, I engaged with the administration of distributed computing envir
 | timothy / deployer / root | * | Local | 'sudo' group | controller-timothy |
 | deployer / root | * | Local | 'wheel' group | ansible01-timothy |
 | deployer / root | * | Local | 'wheel' group | ansible02-timothy |
+| administrator | * | Local | Admin privileges | dfs01-timothy |
+| administrator | * | Local | Admin privileges | dfs02-timothy |

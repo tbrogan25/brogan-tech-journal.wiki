@@ -12,6 +12,7 @@ In this course, I examined network-based threats, whether originating from the I
 * [[5.1: Wazuh WAF]]
 * [[6.1: Port Forwarding and Jump Boxes]]
 * [[Project 1: OSQuery]]
+* [[Assessment Prep]]
 
 ### [[Lecture Notes]]
 

@@ -21,8 +21,10 @@
 
 ## Tasks
 
-* **TAKE SNAPSHOT OF ALL NEW MACHINES**
 * Add to correct networks
+* **TAKE SNAPSHOT OF ALL NEW MACHINES**
+
+``` ```
 
 ### traveler (WAN)
 

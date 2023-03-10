@@ -1,6 +1,6 @@
 # Installing Hadoop 3.3.4 Multi-Node Cluster on UBUNTU LINUX****
 
-### Install Hadoop NameNode on controller-timothy:
+### Install Hadoop NameNode on Ubuntu machine:
 
 #### Install Java Development Kit (JDK) version 8 or higher
 ```

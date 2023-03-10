@@ -70,7 +70,7 @@ The following file edit is for the DataNodes to determine where NameNode is host
 ```
 <property>
   <name>fs.default.name</name>
-  <value>hdfs://localhost:9000</value>
+  <value>hdfs://[NAMENODE_IP]:9000</value>
 </property>
 ```
 
@@ -82,6 +82,10 @@ Determine how many divisions to make of a file into blocks (in this case, files 
 <property>
   <name>dfs.replication</name>
   <value>1</value>
+</property>
+<property>
+  <name>dfs.datanode.address</name>
+  <value>[DATANODE_IP]:9866</value>
 </property>
 ```
 
@@ -226,7 +230,79 @@ hdfs datanode
 
 This will start the DataNode and it should connect to the Namenode automatically.
 
-I am having errors with this command and will update when I fix it. The DataNode cannot communicate with the NameNode, and I am trying to fix it.
+Then check the status of the datanode by navigating to ``/home/[your_user]/Downloads/hadoop-3.3.4/bin`` with ``hdfs dfsadmin -report``
+
+I am having errors with the ``hdfs datanode`` command and will update when I fix it. The DataNode cannot communicate with the NameNode, and I am trying to fix it.
+
+![image](https://user-images.githubusercontent.com/89802481/224209739-8c989796-16a4-43b9-a1be-828328aeb4fb.png)
+
+Fix:
+
+Stop and start both the NameNode and DataNode daemons. 
+
+On the NameNode, navigate to the ``/home/[your_user]/Downloads/hadoop-3.3.4/sbin`` directory and run:
+
+``
+stop-all.sh
+start-dfs.sh
+``
+
+![image](https://user-images.githubusercontent.com/89802481/224213905-aed6a910-db0a-49e0-af1d-5cf817e80f49.png)
+
+Navigate to the same directory on the DataNode and run;
+
+``
+stop-all.sh
+hadoop-daemon.sh start datanode
+``
+
+To check if it's running:
+
+``jps``
+
+or 
+
+``hdfs dfsadmin -report``
+
+![image](https://user-images.githubusercontent.com/89802481/224214103-be825b3e-f266-4a55-9ccd-2e375672ece4.png)
+
+### Data Storage on DataNode
+
+After you create a directory on the HDFS cluster using the hdfs dfs -mkdir command, you can put a file on the HDFS cluster using the hdfs dfs -put command.
+
+The hdfs dfs -put command copies the specified file from the local file system to the HDFS file system. By default, the file is split into multiple blocks and distributed across the DataNodes in the Hadoop cluster.
+
+To put a file on the HDFS cluster, you would use a command like this:
+
+lua
+Copy code
+hdfs dfs -put /path/to/local/file /path/on/hdfs
+Here, /path/to/local/file is the path to the file on the local file system, and /path/on/hdfs is the path to the directory on the HDFS file system where you want to put the file.
+
+For example, if you created a directory /test on the HDFS file system using the hdfs dfs -mkdir command, you could put a file example.txt from your local file system into the /test directory on the HDFS file system using the following command:
+
+bash
+Copy code
+hdfs dfs -put /home/user/example.txt /test/
+This command would copy the example.txt file from your local file system to the /test directory on the HDFS file system.
+
+Yes, you can see the directory on the HDFS file system from a DataNode. When you create a directory on the HDFS file system using the hdfs dfs -mkdir command, the directory is replicated across multiple DataNodes in the Hadoop cluster. So, any DataNode in the cluster can see the directory and the files within it.
+
+You can use the hdfs dfs -ls command to list the contents of a directory on the HDFS file system. For example, to list the contents of the /test directory that you created earlier, you can use the following command:
+
+bash
+Copy code
+hdfs dfs -ls /test
+This command would show the files and directories within the /test directory on the HDFS file system.
+
+Similarly, you can use the hdfs dfs -cat command to view the contents of a file on the HDFS file system. For example, to view the contents of the example.txt file that you uploaded to the /test directory, you can use the following command:
+
+bash
+Copy code
+hdfs dfs -cat /test/example.txt
+This command would display the contents of the example.txt file on the console.
+
+### Apache Hive 
 
 
 

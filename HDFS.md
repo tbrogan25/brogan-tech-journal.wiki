@@ -1,5 +1,9 @@
 # Installing Hadoop 3.3.4 Multi-Node Cluster on UBUNTU LINUX****
 
+**NOTE: I'm not using vCenter machines for this. I'm using two Ubuntu Linux VMs in VMWare.**
+
+https://ubuntu.com/download/desktop/thank-you?version=22.04.2&architecture=amd64
+
 ### Install Hadoop NameNode on Ubuntu machine:
 
 #### Install Java Development Kit (JDK) version 8 or higher

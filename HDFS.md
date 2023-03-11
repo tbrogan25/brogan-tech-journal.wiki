@@ -277,38 +277,35 @@ or
 
 ### Data Storage on DataNode
 
-After you create a directory on the HDFS cluster using the hdfs dfs -mkdir command, you can put a file on the HDFS cluster using the hdfs dfs -put command.
+After you create a directory on the HDFS cluster using the ``hdfs dfs -mkdir`` command, you can put a file on the HDFS cluster using the ``hdfs dfs -put`` command.
 
-The hdfs dfs -put command copies the specified file from the local file system to the HDFS file system. By default, the file is split into multiple blocks and distributed across the DataNodes in the Hadoop cluster.
+The ``hdfs dfs -put`` command copies the specified file from the local file system to the HDFS file system. By default, the file is split into multiple blocks and distributed across the DataNodes in the Hadoop cluster.
 
 To put a file on the HDFS cluster, you would use a command like this:
 
-lua
-Copy code
-hdfs dfs -put /path/to/local/file /path/on/hdfs
+``hdfs dfs -put /path/to/local/file /path/on/hdfs``
+
 Here, /path/to/local/file is the path to the file on the local file system, and /path/on/hdfs is the path to the directory on the HDFS file system where you want to put the file.
 
 For example, if you created a directory /test on the HDFS file system using the hdfs dfs -mkdir command, you could put a file example.txt from your local file system into the /test directory on the HDFS file system using the following command:
 
-bash
-Copy code
-hdfs dfs -put /home/user/example.txt /test/
+
+``hdfs dfs -put /home/user/example.txt /test/``
+
 This command would copy the example.txt file from your local file system to the /test directory on the HDFS file system.
 
 Yes, you can see the directory on the HDFS file system from a DataNode. When you create a directory on the HDFS file system using the hdfs dfs -mkdir command, the directory is replicated across multiple DataNodes in the Hadoop cluster. So, any DataNode in the cluster can see the directory and the files within it.
 
-You can use the hdfs dfs -ls command to list the contents of a directory on the HDFS file system. For example, to list the contents of the /test directory that you created earlier, you can use the following command:
+You can use the ``hdfs dfs -ls`` command to list the contents of a directory on the HDFS file system. For example, to list the contents of the /test directory that you created earlier, you can use the following command:
 
-bash
-Copy code
-hdfs dfs -ls /test
+``hdfs dfs -ls /test``
+
 This command would show the files and directories within the /test directory on the HDFS file system.
 
-Similarly, you can use the hdfs dfs -cat command to view the contents of a file on the HDFS file system. For example, to view the contents of the example.txt file that you uploaded to the /test directory, you can use the following command:
+Similarly, you can use the ``hdfs dfs -cat`` command to view the contents of a file on the HDFS file system. For example, to view the contents of the example.txt file that you uploaded to the /test directory, you can use the following command:
 
-bash
-Copy code
-hdfs dfs -cat /test/example.txt
+``hdfs dfs -cat /test/example.txt``
+
 This command would display the contents of the example.txt file on the console.
 
 ### Apache Hive 

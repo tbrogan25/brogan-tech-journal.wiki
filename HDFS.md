@@ -74,7 +74,7 @@ The following file edit is for the DataNodes to determine where NameNode is host
 </property>
 ```
 
-![image](https://user-images.githubusercontent.com/89802481/224203578-8e56dd7d-9f76-4bb9-965a-32a084539526.png)
+![image](https://user-images.githubusercontent.com/89802481/224373589-6e4773d4-2497-40eb-b8e6-6e9df836a040.png)
 
 Determine how many divisions to make of a file into blocks (in this case, files will be whole with '1') in hdfs-site.xml:
 
@@ -89,7 +89,7 @@ Determine how many divisions to make of a file into blocks (in this case, files 
 </property>
 ```
 
-![image](https://user-images.githubusercontent.com/89802481/224203780-c15243d1-b5cc-4230-be4d-89e04553f4ad.png)
+![image](https://user-images.githubusercontent.com/89802481/224374494-abc4583a-4825-4deb-9cb0-3201ad8312db.png)
 
 I ran into errors running the following command:
 
@@ -108,11 +108,17 @@ THEN run ``hdfs namenode -format`` (if it wasn't working for you either)
 
 ``start-all.sh`` to start
 
+![image](https://user-images.githubusercontent.com/89802481/224375224-c36f5320-d812-44e0-8a8f-45c6633375fb.png)
+
+
 Verify Hadoop is running by entering the following into browser:
 
 ``http://localhost:9870/``
 
 ![image](https://user-images.githubusercontent.com/89802481/224182714-a3b8741d-1667-4d33-a1ec-6da3b9acbe68.png)
+
+![image](https://user-images.githubusercontent.com/89802481/224378820-3c24f06c-d7bc-4f21-9a3f-b478c3bd388c.png)
+
 
 ---------------------------------------------------------------------------
 
@@ -206,6 +212,9 @@ In the core-site.xml file, add the following configuration:
   </property>
 </configuration>
 ```
+
+![image](https://user-images.githubusercontent.com/89802481/224376453-e78db8d4-83ef-4cb4-bc1e-26fac49bd7a3.png)
+
 
 In the hdfs-site.xml file, add the following configuration:
 

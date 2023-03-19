@@ -350,4 +350,8 @@ For example, to view the contents of the ``example.txt`` file that Was uploaded 
 
 ``hdfs dfs -cat /test/example.txt``
 
+---------------------------------------------------------------------------
+
 ### Apache Hive 
+
+**add potential notes from jaden here**

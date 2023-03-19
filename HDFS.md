@@ -1,6 +1,8 @@
-Below: Documentation
-Presentation Slides --> (Here)[https://docs.google.com/presentation/d/1V0UHKNCqBifkRQsTDoP3lfzxTqIfOamqwNlchq9u5Rw/edit#slide=id.p]
-Demo Video --> (Here)[]
+**Below** --> Documentation
+
+**Presentation Slides** --> [Here](https://docs.google.com/presentation/d/1V0UHKNCqBifkRQsTDoP3lfzxTqIfOamqwNlchq9u5Rw/edit#slide=id.p)
+
+**Demo Video** --> [Here]()
 
 # Installing HDFS Multi-Node Cluster on Ubuntu
 

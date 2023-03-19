@@ -1,4 +1,4 @@
-**Below** --> Documentation
+**Documentation** --> Below
 
 **Presentation Slides** --> [Here](https://docs.google.com/presentation/d/1V0UHKNCqBifkRQsTDoP3lfzxTqIfOamqwNlchq9u5Rw/edit#slide=id.p)
 
@@ -358,4 +358,5 @@ For example, to view the contents of the ``example.txt`` file that Was uploaded 
 
 ## Apache Hive 
 
-**add potential notes from jaden here**
+
+

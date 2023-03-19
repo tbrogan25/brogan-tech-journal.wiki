@@ -24,17 +24,15 @@ HDFS, or Hadoop Distributed File System, is a distributed file system designed t
 
 HDFS provides a simple client interface that allows users to interact with the file system. The interface provides basic file system operations such as create, read, write, and delete, as well as more advanced operations such as append and truncate.
 
-## Installation
-
-### Prerequisites
+## Installation Prerequisites
 
 **NOTE: I'm not using vCenter machines for this guide. I'm using two Ubuntu 22.04.4 VMs in VMWare.**
 
 Download the [Ubuntu Linux 22.04.2 ISO](https://ubuntu.com/download/desktop/thank-you?version=22.04.2&architecture=amd64)
 
-### Install HDFS NameNode on Ubuntu 22.04.2:
+## Install HDFS NameNode on Ubuntu 22.04.2:
 
-#### Install Java Development Kit (JDK) version 8 or higher
+### Install Java Development Kit (JDK) version 8 or higher
 ```
 sudo apt update
 sudo apt install openjdk-8-jdk
@@ -43,7 +41,7 @@ java -version
 
 ![image](https://user-images.githubusercontent.com/89802481/224170512-5b14d026-4048-41e8-86cf-48f1343bdce4.png)
 
-#### Install SSH Client and Server
+### Install SSH Client and Server
 
 ```
 sudo apt install openssh-client openssh-server
@@ -63,7 +61,7 @@ Then test with:
 ssh localhost
 ```
 
-#### Download [Hadoop 3.3.4](https://hadoop.apache.org/release/3.3.4.html)
+### Download [Hadoop 3.3.4](https://hadoop.apache.org/release/3.3.4.html)
 
 ```
 tar -xzf hadoop-3.3.4.tar.gz
@@ -154,9 +152,9 @@ Verify Hadoop is running by entering the following into browser:
 
 ---------------------------------------------------------------------------
 
-### On HDFS DataNode on Ubuntu 22.04.2:
+## On HDFS DataNode on Ubuntu 22.04.2:
 
-#### Install Java Development Kit (JDK) version 8 or higher
+### Install Java Development Kit (JDK) version 8 or higher
 
 ```
 sudo apt update
@@ -166,7 +164,7 @@ java -version
 
 ![image](https://user-images.githubusercontent.com/89802481/224170512-5b14d026-4048-41e8-86cf-48f1343bdce4.png)
 
-#### Install SSH Client and Server
+### Install SSH Client and Server
 
 ```
 sudo apt install openssh-client openssh-server
@@ -202,7 +200,7 @@ ssh-copy-id -i ~/.ssh/id_rsa.pub [datanode_username]@[datanode_IP]
 
 Then test it by SSHing into each machine from the other.
 
-#### Download [Hadoop 3.3.4](https://hadoop.apache.org/release/3.3.4.html)
+### Download [Hadoop 3.3.4](https://hadoop.apache.org/release/3.3.4.html)
 
 ```
 tar -xzf hadoop-3.3.4.tar.gz
@@ -306,9 +304,9 @@ hdfs dfsadmin -report
 
 ![image](https://user-images.githubusercontent.com/89802481/224214103-be825b3e-f266-4a55-9ccd-2e375672ece4.png)
 
-### Storing Data on DataNode
+## Storing Data on DataNode
 
-#### Making Directories & Adding Files
+### Making Directories & Adding Files
 
 Create a directory on the HDFS cluster:
 
@@ -332,7 +330,7 @@ For example, if you created a directory ``/test`` on the HDFS file system using 
 
 This command would copy the ``example.txt`` file from your local file system to the ``/test`` directory on the HDFS file system.
 
-#### View Directory and File Contents
+### View Directory and File Contents
 
 List the contents of a directory on the HDFS file system:
 
@@ -352,6 +350,6 @@ For example, to view the contents of the ``example.txt`` file that Was uploaded 
 
 ---------------------------------------------------------------------------
 
-### Apache Hive 
+## Apache Hive 
 
 **add potential notes from jaden here**

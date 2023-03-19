@@ -1,3 +1,11 @@
+Authors:
+
+Tim Brogan
+
+Jaden Gilmond
+
+Cameron Provost
+
 **Documentation** --> Below
 
 **Presentation Slides** --> [Here](https://docs.google.com/presentation/d/1V0UHKNCqBifkRQsTDoP3lfzxTqIfOamqwNlchq9u5Rw/edit#slide=id.p)

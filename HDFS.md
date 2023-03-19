@@ -1,10 +1,38 @@
-# Installing Hadoop 3.3.4 Multi-Node Cluster on UBUNTU LINUX****
+# Installing HDFS Multi-Node Cluster on Ubuntu
 
-**NOTE: I'm not using vCenter machines for this. I'm using two Ubuntu Linux VMs in VMWare.**
+## What is HDFS?
 
-https://ubuntu.com/download/desktop/thank-you?version=22.04.2&architecture=amd64
+HDFS, or Hadoop Distributed File System, is a distributed file system designed to store and manage large amounts of data across multiple machines. HDFS is widely used in big data processing applications.
 
-### Install Hadoop NameNode on Ubuntu machine:
+**Features:**
+
+* *Scalability*: HDFS is designed to scale horizontally, allowing it to handle petabytes of data across thousands of hardware nodes.
+
+* *Block-storage*: The data stored on HDFS is divided into blocks, each of which is typically 64MB or 128MB in size. Blocks are replicated across multiple DataNodes to ensure fault tolerance.
+
+* *Fault-tolerance*: HDFS is designed to be fault-tolerant, meaning that it can continue to function even if one or more nodes fail. This is achieved through data replication across multiple nodes, with each node storing multiple copies of the data. By default, HDFS replicates each block three times, but this can be configured to a different number depending on the specific requirements of the application.
+
+* *High throughput*: HDFS is optimized for high throughput data access, making it suitable for big data processing applications that require large-scale data processing.
+
+**Architecture:**
+
+* **NameNode**: The NameNode is the central component of HDFS and is responsible for managing the file system namespace and regulating access to files. It maintains a metadata table that contains information about the location and status of each block of data stored on the system.
+
+* **DataNode**: The DataNode is responsible for storing and retrieving data from the HDFS. Each DataNode manages the data stored on its local disk and communicates with the NameNode to report the status of the blocks it stores.
+
+![image](https://user-images.githubusercontent.com/89802481/226202449-ed9bc9bb-c25b-44ab-9e25-8dba75ffb2e3.png)
+
+HDFS provides a simple client interface that allows users to interact with the file system. The interface provides basic file system operations such as create, read, write, and delete, as well as more advanced operations such as append and truncate.
+
+## Installation
+
+### Prerequisites
+
+**NOTE: I'm not using vCenter machines for this guide. I'm using two Ubuntu 22.04.4 VMs in VMWare.**
+
+Download the [Ubuntu Linux 22.04.2 ISO](https://ubuntu.com/download/desktop/thank-you?version=22.04.2&architecture=amd64)
+
+### Install HDFS NameNode on Ubuntu 22.04.2:
 
 #### Install Java Development Kit (JDK) version 8 or higher
 ```
@@ -126,7 +154,7 @@ Verify Hadoop is running by entering the following into browser:
 
 ---------------------------------------------------------------------------
 
-### On DataNode
+### On HDFS DataNode on Ubuntu 22.04.2:
 
 #### Install Java Development Kit (JDK) version 8 or higher
 
@@ -255,33 +283,40 @@ Stop and start both the NameNode and DataNode daemons.
 
 On the NameNode, navigate to the ``/home/[your_user]/Downloads/hadoop-3.3.4/sbin`` directory and run:
 
-``
+```
 stop-all.sh
 start-dfs.sh
-``
+```
 
 ![image](https://user-images.githubusercontent.com/89802481/224213905-aed6a910-db0a-49e0-af1d-5cf817e80f49.png)
 
 Navigate to the same directory on the DataNode and run;
 
-``
+```
 stop-all.sh
 hadoop-daemon.sh start datanode
-``
+```
 
-To check if it's running:
+To check if it's running, run either of the two commands:
 
-``jps``
-
-or 
-
-``hdfs dfsadmin -report``
+```
+jps
+hdfs dfsadmin -report
+```
 
 ![image](https://user-images.githubusercontent.com/89802481/224214103-be825b3e-f266-4a55-9ccd-2e375672ece4.png)
 
-### Data Storage on DataNode
+### Storing Data on DataNode
 
-After you create a directory on the HDFS cluster using the ``hdfs dfs -mkdir`` command, you can put a file on the HDFS cluster using the ``hdfs dfs -put`` command.
+#### Making Directories & Adding Files
+
+Create a directory on the HDFS cluster:
+
+``hdfs dfs -mkdir`` 
+
+Put a file on the HDFS cluster:
+
+``hdfs dfs -put``
 
 The ``hdfs dfs -put`` command copies the specified file from the local file system to the HDFS file system. By default, the file is split into multiple blocks and distributed across the DataNodes in the Hadoop cluster.
 
@@ -289,34 +324,30 @@ To put a file on the HDFS cluster, you would use a command like this:
 
 ``hdfs dfs -put /path/to/local/file /path/on/hdfs``
 
-Here, /path/to/local/file is the path to the file on the local file system, and /path/on/hdfs is the path to the directory on the HDFS file system where you want to put the file.
+Here, ``/path/to/local/file`` is the path to the file on the local file system, and ``/path/on/hdfs`` is the path to the directory on the HDFS file system where you want to put the file.
 
-For example, if you created a directory /test on the HDFS file system using the hdfs dfs -mkdir command, you could put a file example.txt from your local file system into the /test directory on the HDFS file system using the following command:
-
+For example, if you created a directory ``/test`` on the HDFS file system using the ``hdfs dfs -mkdir`` command, you could put a file ``example.txt`` from your local file system into the ``/test`` directory on the HDFS file system using the following command:
 
 ``hdfs dfs -put /home/user/example.txt /test/``
 
-This command would copy the example.txt file from your local file system to the /test directory on the HDFS file system.
+This command would copy the ``example.txt`` file from your local file system to the ``/test`` directory on the HDFS file system.
 
-Yes, you can see the directory on the HDFS file system from a DataNode. When you create a directory on the HDFS file system using the hdfs dfs -mkdir command, the directory is replicated across multiple DataNodes in the Hadoop cluster. So, any DataNode in the cluster can see the directory and the files within it.
+#### View Directory and File Contents
 
-You can use the ``hdfs dfs -ls`` command to list the contents of a directory on the HDFS file system. For example, to list the contents of the /test directory that you created earlier, you can use the following command:
+List the contents of a directory on the HDFS file system:
+
+``hdfs dfs -ls`` 
+
+For example, to list the contents of the ``/test`` directory that was created earlier, you can use the following command:
 
 ``hdfs dfs -ls /test``
 
-This command would show the files and directories within the /test directory on the HDFS file system.
+List the contents of a file on the HDFS file system: 
 
-Similarly, you can use the ``hdfs dfs -cat`` command to view the contents of a file on the HDFS file system. For example, to view the contents of the example.txt file that you uploaded to the /test directory, you can use the following command:
+``hdfs dfs -cat``
+
+For example, to view the contents of the ``example.txt`` file that Was uploaded to the ``/test`` directory, you can use the following command:
 
 ``hdfs dfs -cat /test/example.txt``
 
-This command would display the contents of the example.txt file on the console.
-
 ### Apache Hive 
-
-
-
-
-
-
-

@@ -1,10 +1,10 @@
 **Authors:**
 
-Tim Brogan
+* Tim Brogan
 
-Jaden Gilmond
+* Jaden Gilmond
 
-Cameron Provost
+* Cameron Provost
 
 **Documentation** --> Below
 

@@ -366,5 +366,101 @@ For example, to view the contents of the ``example.txt`` file that Was uploaded 
 
 ## Apache Hive 
 
+Apache Hive is a data warehouse infrastructure that provides data summarization, querying, and analysis using SQL-like queries. It is built on top of Apache Hadoop and HDFS (Hadoop Distributed File System), and it is designed to enable data processing of large data sets in a distributed environment.
+
+Install Apache Hive with:
+
+```
+wget https://dlcdn.apache.org/hive/hive-4.0.0-alpha-1/hive-4.0.0-alpha-1-bin.tar.gz
+tar zxvf apache-hive-4.0.0-alpha-1-bin.tar.gz
+sudo mv apache-hive-4.0.0-alpha-1-bin /usr/local/hive
+```
+
+Add environment variables to the ``~/.bashrc`` file
+
+```
+nano ~/.bashrc
+```
+
+Write the following at the end of the file, then save/exit:
+
+```
+export HIVE_HOME=/usr/local/hive
+export PATH=$PATH:$HIVE_HOME/bin
+```
+
+Reload the .bashrc file;
+
+``source ~/.bashrc``
+
+Create a new directory for Apache Hive as specified in the above environment variables.
+
+``sudo mkdir -p /usr/local/hive/metastore_db``
+
+And give it permissions:
+
+``sudo chmod -R 777 /usr/local/hive/metastore_db``
+
+
+You'll then need to configure the metastore database so you'll need to edit the ``hive-site.xml`` file
+
+``sudo vi /usr/local/hive/conf/hive-site.xml`` (file location)
+
+Add the following:
+
+```
+<property>
+  <name>hive.exec.scratchdir</name>
+  <value>/tmp/hive-${user.name}</value>
+  <description>Scratch space for Hive jobs</description>
+</property>
+<property>
+  <name>hive.metastore.warehouse.dir</name>
+  <value>/user/hive/warehouse</value>
+  <description>Location of Hive table data in HDFS</description>
+</property>
+<property>
+  <name>javax.jdo.option.ConnectionURL</name>
+  <value>jdbc:mysql://ubuntu:3306/hive?createDatabaseIfNotExist=true</value>
+  <description>JDBC connect string for a JDBC metastore</description>
+</property>
+<property>
+  <name>javax.jdo.option.ConnectionDriverName</name>
+  <value>com.mysql.jdbc.Driver</value>
+  <description>Driver class name for a JDBC metastore</description>
+</property>
+<property>
+  <name>javax.jdo.option.ConnectionUserName</name>
+  <value>hive</value>
+  <description>Username to use against metastore database</description>
+</property>
+<property>
+  <name>javax.jdo.option.ConnectionPassword</name>
+  <value>password</value>
+  <description>Password to use against metastore database</description>
+</property>
+<property>
+  <name>hive.metastore.uris</name>
+  <value>thrift://ubuntu:9083</value>
+  <description>Thrift URI for the remote metastore</description>
+</property>
+```
+
+Make sure to replace the values in the properties with the appropriate values for your setup. For example, replace "ubuntu" with the hostname or IP address of your Ubuntu machine, and "password" with the actual password for the hive user.
+
+Start the hive metastore service:
+
+``nohup /usr/local/hive/bin/hive --service metastore &``
+
+And the the hive shell:
+
+``/usr/local/hive/bin/hive``
+
+Copy the Hadoop configuration files from the Ubuntu machine to the CentOS 7 machine where Hive is installed. You can do this using the scp command
+
+``scp -r hadoopuser@ubuntu:/usr/local/hadoop/etc/hadoop /usr/local/hive/``
+
+
+
 
 

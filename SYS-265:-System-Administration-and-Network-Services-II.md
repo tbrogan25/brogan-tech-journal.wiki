@@ -12,6 +12,7 @@ In this course, I engaged with the administration of distributed computing envir
 * [[Automation with Ansible]]
 * [[DFS]]
 * [[HDFS]]
+* [[AD GPO]]
 
 ![image](https://user-images.githubusercontent.com/89802481/212734382-127c8c97-6636-48da-b567-8fbe02099e78.png)
 

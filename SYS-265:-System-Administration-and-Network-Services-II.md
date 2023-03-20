@@ -38,7 +38,7 @@ In this course, I engaged with the administration of distributed computing envir
 | timothy.brogan-loc | *  | Local  | In disuse as wks01 is on domain | wks01-timothy |
 | timothy\timothy.brogan | * | Domain | Basic privileges | |
 | timothy\timothy.brogan-adm | * | Domain | Admin privileges, 'Domain Admins' group | web01-timothy, mgmt01-timothy |
-| timothy\administrator | * | Domain  | Admin privileges, 'Domain Admins' group | ad01-timothy |
+| timothy\administrator | *! | Domain  | Admin privileges, 'Domain Admins' group | ad01-timothy |
 | timothy (RETIRED) | * | Local | Basic privileges | web01-timothy |
 | timothy / root (RETIRED) | * | Local | Basic privileges | nmon01-timothy |
 | timothy / root /champuser (RETIRED) | * | Local | 'sudo' group | docker01-timothy |

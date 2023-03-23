@@ -13,6 +13,7 @@ In this course, I examined network-based threats, whether originating from the I
 * [[6.1: Port Forwarding and Jump Boxes]]
 * [[Project 1: OSQuery]]
 * [[Assessment Prep]]
+* [[9.1: Adhoc VPN with SSH]]
 
 ### [[Lecture Notes]]
 

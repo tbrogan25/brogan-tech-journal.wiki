@@ -21,15 +21,16 @@ In this course, I examined network-based threats, whether originating from the I
 
 | Hostname      | IP / Netmask  |  Description                       |
 | ------------- | ------------- | -------------                      | 
-| fw01-timothy (eth0)  | 10.0.17.129/24 | VyOS Firewall WAN Adapter |
-| rw01-timothy | 10.0.17.29/24 | Ubuntu Linux on WAN |  
-| fw01-timothy (eth1)  | 172.16.50.2/29 | VyOS Firewall DMZ Adapter |  
-| web01-timothy | 172.16.50.3/29 | CentOS 7 on DMZ  |  
-| jump-timothy | 172.16.50.4/29 | CentOS 7 on DMZ  | 
-| log01-timothy (RETIRED) | 172.16.50.5/29 | CentOS 7 on DMZ  |    
-| fw01-timothy (eth2)  | 172.16.150.2/24 | VyOS Firewall LAN Adapter |  
+| edge01-timothy (eth0)  | 10.0.17.129/24 | VyOS Firewall WAN Adapter |
+| traveler-timothy | 10.0.17.29/24 | Windows 10 on WAN |  
+| edge01-timothy (eth1)  | 172.16.50.2/29 | VyOS Firewall DMZ Adapter |  
+| nginx01-timothy | 172.16.50.3/29 | CentOS 7 on DMZ  |  
+| jump-timothy | 172.16.50.4/29 | Ubuntu on DMZ  | 
+| log01-timothy (RETIRED) | 172.16.50.5/29 | CentOS 7 on DMZ  |  
+| edge01-timothy (eth2)  | 172.16.150.2/24 | VyOS Firewall LAN Adapter |    
 | fw-mgmt-timothy (eth0)  | 172.16.150.3/24 | VyOS Firewall LAN Adapter |
-| mgmt01-timothy | 172.16.150.10/24 | xubuntu on LAN  |  
+| mgmt01-timothy | 172.16.150.10/24 | xubuntu on LAN  | 
+| dhcp-timothy | 172.16.150.25/24 | Ubuntu on DMZ  |  
 | wks01-timothy | 172.16.150.50/24 | Windows 10 on LAN  |  
 | fw-mgmt-timothy (eth1)  | 172.16.200.2/28 | VyOS Firewall MGMT Adapter |
 | wazuh-timothy | 172.16.200.10/28 | Ubuntu on MGMT |
@@ -37,10 +38,10 @@ In this course, I examined network-based threats, whether originating from the I
 
 | Username | Password | Type | Description | Machine| 
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| vyos | * | Local |  | fw01-timothy |
-| timothy / root | * | Local |  | web01-timothy |
+| vyos | * | Local |  | edge01-timothy |
+| timothy | * | Local |  | nginx01-timothy |
 | timothy / root / champuser | * | Local |  | log01-timothy |
-| timothy / root| * | Local |  | rw01-timothy |
+| timothy | * | Local |  | traveler-timothy |
 | timothy / champuser | * | Local | 'sudo' group | mgmt01-timothy |
 | timothy | * | Local |  | wks01-timothy |
 | vyos | * | Local |  | fw-mgmt-timothy |

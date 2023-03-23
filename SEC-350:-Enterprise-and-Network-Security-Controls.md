@@ -52,4 +52,20 @@ In this course, I examined network-based threats, whether originating from the I
 | timothy / champuser / root | * | Local | 'sudo' group | jump-timothy |
 | timothy-jump | * | Local | Passwordless; unprivileged | jump-timothy |
 
+| Hostname      | IP / Netmask  |  Description                       |
+| ------------- | ------------- | -------------                      | 
+| edge01-timothy (eth0)  | 10.0.17.129/24 | VyOS Firewall WAN Adapter |
+| traveler-timothy | 10.0.17.29/24 | Windows 10 on WAN |  
+| edge01-timothy (eth1)  | 172.16.50.2/29 | VyOS Firewall DMZ Adapter |  
+| nginx01-timothy | 172.16.50.3/29 | CentOS 7 on DMZ  |  
+| jump-timothy | 172.16.50.4/29 | Ubuntu on DMZ  | 
+| edge01-timothy (eth2)  | 172.16.150.2/24 | VyOS Firewall LAN Adapter |    
+| fw-mgmt-timothy (eth0)  | 172.16.150.3/24 | VyOS Firewall LAN Adapter |
+| mgmt01-timothy | 172.16.150.10/24 | xubuntu on LAN  | 
+| dhcp-timothy | 172.16.150.25/24 | Ubuntu on DMZ  |  
+| wks01-timothy | 172.16.150.50/24 | Windows 10 on LAN  |  
+| fw-mgmt-timothy (eth1)  | 172.16.200.2/28 | VyOS Firewall MGMT Adapter |
+| wazuh-timothy | 172.16.200.10/28 | Ubuntu on MGMT |
+| mgmt02-timothy | 172.16.200.11/28 | Windows Server 2016 on MGMT |
+
            

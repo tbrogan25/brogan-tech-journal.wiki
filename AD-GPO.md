@@ -28,6 +28,10 @@ SamAccountName:
 
 ![image](https://user-images.githubusercontent.com/89802481/227793467-51b22395-ff56-4cef-9314-29e2e6bd1c8b.png)
 
+Add an AD User to an OU in PowerShell: 
+
+* ``Get-ADUser [username] | Move-ADObject -TargetPath [OU Path]``
+
 Delete an OU in PowerShell:
 
 ```
@@ -40,6 +44,10 @@ Remove-ADOrganizationalUnit -Identity "OU=Test OU,DC=timothy,DC=local"
 ```New-GPO -Name "Deploy SW" | New-GPLink -Target "OU=Software Deploy,DC=timothy,DC=local"```
 
 ```New-GPPackage -Name "Software Installation" -Path "\\mgmt01-timothy\Software\putty-64bit-0.78-installer.msi" -AllowUserInteraction $false -InstallPriority 1 -DependentApplications @() -SupportAppList $false -GPODisplayName "Software Installation" -GPOID "73b8731b-c151-4c0d-90a1-bdabf28d7e09" -Type "Deploy" -IsMachineTarget $true```
+
+## Searching Event Log in PS
+
+``Get-EventLog -LogName System -InstanceId [Event ID]``
 
 
 

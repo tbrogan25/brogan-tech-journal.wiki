@@ -14,6 +14,7 @@ In this course, I examined network-based threats, whether originating from the I
 * [[Project 1: OSQuery]]
 * [[Assessment Prep]]
 * [[9.1: Adhoc VPN with SSH]]
+* [[Project 2: VPN]]
 
 ### [[Lecture Notes]]
 

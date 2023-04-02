@@ -232,7 +232,7 @@ Hallelujah
 
 ## Troubleshooting
 
-At this point, an RDP session would not work after all of the above configuration. 
+Initially, an RDP session would not work after all of the above configuration. 
 
 Within the WireGuard GUI, data was being sent out from traveler-timothy but not being received by jump or mgmt02. I noticed that the guide I followed had the peer's ``Endpoint`` field configured to include the WireGuard port ``51820`` when communicating with the server. However the port for the actual tunnel connection was randomized and changed every time I activated/deactivated the tunnel. This may mean that the WireGuard tunnel between traveler and jump was using a randomized port while the peer needed to communicate with the server specifically on port 51820, so I specified the correct port with the ``ListenPort`` field.
 

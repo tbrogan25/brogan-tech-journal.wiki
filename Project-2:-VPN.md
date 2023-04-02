@@ -218,6 +218,17 @@ Then make sure the WireGuard tunnel can be activated on traveler-timothy within 
 
 ![image](https://user-images.githubusercontent.com/89802481/229371882-11fb7254-0a12-44d6-8e10-4bd86b154a91.png)
 
+### Summary
+
+This is the last of the configuration that needs to be done for traveler-timothy to access mgmt02 via a VPN. In this last step, I configured edge01 to allow RDP traffic from the DMZ to the LAN (it was already configured from the LAN to MGMT due to the last lab). Then I activated the WireGuard tunnel which should successfully allow traffic bound for mgmt02 to be forwarded via jump.
+
+## Success
+
+![image](https://user-images.githubusercontent.com/89802481/229379707-3fd1ec29-3fb4-4b44-9297-424511802510.png)
+
+![image](https://user-images.githubusercontent.com/89802481/229379718-8b2a6513-d0e8-4cf4-b2e0-87cf4c2017b2.png)
+
+Hallelujah
 
 ## Troubleshooting
 

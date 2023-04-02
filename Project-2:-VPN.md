@@ -185,11 +185,13 @@ The ``Endpoint`` field specifies the public address (not virtual VPN address) of
 
 ### Summary:
 
-At this stage, 
+At this stage, I have installed and configured WireGuard on traveler-timothy so that any traffic destined for mgmt02-timothy is sent through the VPN tunnel to jump-timothy and forwarded onward. 
 
-## 3. Wireguard Client and Server Communication
+Note from future Me: I also discovered the cause of my future errors by adding NAT destination rules and port forwarding jump-timothy. I also changed the IP in the client configuration accordingly, from jump's real IP to edge01's public IP.
 
-The Wireguard client's public key now needs to be added to jump-timothy. On jump:
+## 3. WireGuard Client and Server Communication
+
+The WireGuard client's public key now needs to be added to jump-timothy. On jump:
 
 ``sudo wg set wg0 peer 7g5FzFBvZVWCipkbUvVHoUtZurUxfbZJ/eNk5pBf12g= allowed-ips 10.8.0.2``
 
@@ -197,12 +199,11 @@ Check the status of the tunnel with ``sudo wg``
 
 ![image](https://user-images.githubusercontent.com/89802481/229369757-1be1867e-88e0-4ac3-a511-2b32e449342d.png)
 
-All data destined for mgmt02 (172.16.200.11) on the MGMT segment from traveler-timothy will be routed via the Wireguard server on jump-timothy. But first, jump-timothy on the DMZ needs to communicate with mgmt02 on the MGMT segment via RDP, as specified in the above list of goals. The LAN is in between these two network segments.
+All data destined for mgmt02-timothy (172.16.200.11) on the MGMT segment from traveler-timothy will be routed via the WireGuard server on jump-timothy. But first, jump-timothy on the DMZ needs to communicate with mgmt02 on the MGMT segment via RDP, as specified in the above list of goals. The LAN is in between these two network segments.
 
 On edge01:
 
 ```
-* Add access from DMZ-to-LAN
 set firewall name DMZ-to-LAN rule 30 action accept
 set firewall name DMZ-to-LAN rule 30 description "jump to mgmt02 (MGMT)"
 set firewall name DMZ-to-LAN rule 30 destination address 172.16.200.11
@@ -213,48 +214,28 @@ commit
 save
 ```
 
-* Note that fw-mgmt already had rule from last lab, *may be able to delete*
-
-Then the fw-mgmt firewall needs to be configured to allow the aforementioned RDP traffic from the LAN to MGMT. It is essentially the same as the above configuration:
-
-```
-* Add access from LAN to MGMT
-set firewall name LAN-to-MGMT rule 50 action accept
-set firewall name LAN-to-MGMT rule 50 description "jump (DMZ) to mgmt02 (MGMT)"
-set firewall name LAN-to-MGMT rule 50 destination address 172.16.200.11
-set firewall name LAN-to-MGMT rule 50 source address 172.16.50.4
-set firewall name LAN-to-MGMT rule 50 destination port 3389
-set firewall name LAN-to-MGMT rule 50 protocol tcp
-commit 
-save
-```
-
-Then make sure the Wireguard tunnel can be activated on traveler-timothy within the GUI.
+Then make sure the WireGuard tunnel can be activated on traveler-timothy within the GUI.
 
 ![image](https://user-images.githubusercontent.com/89802481/229371882-11fb7254-0a12-44d6-8e10-4bd86b154a91.png)
 
+
 ## Troubleshooting
 
-An RDP session would not work after all of the above configuration. Within the Wireguard GUI, data was being sent out from traveler-timothy but not being received by jump or mgmt02. I noticed that the guide I followed had the peer's ``Endpoint`` field configured to include the Wireguard port ``51820`` when communicating with the server. However the port for the actual tunnel connection was randomized and changed every time I activated/deactivated the tunnel. This meant that the Wireguard tunnel between traveler and jump was using a randomized port while the peer needed to communicate with the server specifically on port 51820.
+At this point, an RDP session would not work after all of the above configuration. 
 
-* Edit the above pasted client configuration to include the ListenPort field
+Within the WireGuard GUI, data was being sent out from traveler-timothy but not being received by jump or mgmt02. I noticed that the guide I followed had the peer's ``Endpoint`` field configured to include the WireGuard port ``51820`` when communicating with the server. However the port for the actual tunnel connection was randomized and changed every time I activated/deactivated the tunnel. This may mean that the WireGuard tunnel between traveler and jump was using a randomized port while the peer needed to communicate with the server specifically on port 51820, so I specified the correct port with the ``ListenPort`` field.
 
 It still was not working. Upon reading the guide comments, I noticed that I can specify ``AllowedIPs`` from within the server configuration file which was not mentioned in the guide. I added the following lines to the ``/etc/wireguard/wg0.conf`` file to allow traveler-timothy and then restarted the Wireguard service on the server.
 
 ```
 [Peer]
-AllowedIPs = 10.8.0.2/24
+AllowedIPs = 10.8.0.2/32
 ```
 
-![image](https://user-images.githubusercontent.com/89802481/229373383-3af2ebf1-5392-4c22-a39c-3a40555bc840.png)
+![image](https://user-images.githubusercontent.com/89802481/229379363-acf0ad71-fcb4-49e9-b7c1-54d58086d81c.png)
 
-* Added commands for windows firewall to allow 51820
+The client's public key will appear after restarting the service.
 
-https://fabianlee.org/2021/05/30/ubuntu-wireguard-vpn-for-ubuntu-servers-with-a-windows-client/
+It was still not working so I checked and updated the local firewalls of traveler-timothy and jump-timothy, making sure that port 51820 was allowed.
 
-* Changing client GUI config  AllowedIPs to be entire network
-
-* PORT FORWARD JUMP-TIMOTHY SO PACKETS TO 51820 GO TO VPN SERVER
-
-
-
+But lastly, I discovered that I had forgotten to port forward jump-timothy to the WAN. Meaning that Tanisha/traveler's WireGuard traffic destined for mgmt02 had nowhere to go. All changes are put in the necessary places in the above documentation.

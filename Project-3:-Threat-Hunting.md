@@ -6,18 +6,18 @@
 
 > Introduce your threat actor and the specific TTPs you are looking for. Who are they and what is their attribution and motivation. Provide an overview of a specific incident attributed to this attacker. 
 
-#### Overview: 
+### Overview: 
 
 The threat group APT32 is believed to operate out of Vietnam and has been linked to a range of cyber espionage campaigns targeting various industries, including automotive, government, human rights, and media organizations. APT32's primary motivation is believed to be espionage, stealing sensitive information from their targets to support Vietnam's economic and national security interests. APT32 is known for using the following TTPs to compromise their targets:
 
-#### TTPs:
+### TTPs:
 
 * PowerShell tools, one-liners, scripts used as backdoors are downloaded from Google Drive, which connects back to a C&C server
 * Scheduled tasks are used to achieve persistence by executing the aforementioned PowerShell script
 * Create a Registry run key or startup folders to execute PowerShell scripts on startup
 * Clearing event log entries
 
-#### Incident:
+### Incident:
 
 In 2020, APT32 was discovered carrying out a cyber espionage campaign targeting several foreign organizations, including the government of Laos, a neighboring country of Vietnam. Laos is a member of the Association of Southeast Asian Nations (ASEAN) and has close ties with China. APT32 has previously been linked to attacks targeting ASEAN member countries and has been accused of carrying out cyber espionage campaigns on behalf of the Vietnamese government against China. It's possible that APT32 targeted Laos to gather information about the country's relationship with China and to advance Vietnam's interests in the region. 
 
@@ -32,7 +32,7 @@ To cover their tracks, APT32 also cleared event log entries related to the execu
 
 > Create the conditions that generate the telemetry that are associated with at least three of your TTPs. This could be logs, active processes, strange use of powershell, files, callouts to specific IPs or DNS ,hashes etc…
 
-#### Narrative
+### Narrative
 
 My virtual network environment that I have built throughout the semester belongs to the Laotian government. The threat group APT32 aims to gain access to sensitive information about the government's political and economic activities with China. They have discovered the presence of the network, however, the Laotian government is not oblivious to cyber threats. 
 
@@ -40,19 +40,36 @@ They use a SIEM called Wazuh, a dashboardable security platform used for viewing
 
 They will send a spearphishing email that can download a PowerShell script onto ``wks01-timothy,`` which will then create both a scheduled task and a registry run key that executes it upon startup. It also clears the event logs of the script running as to make it difficult for detection.
 
-#### TTPs in Action
+### TTPs in Action
 
 The following actions adhere to typical APT32 tactics, techniques, and procedures, which I will use to generate the proper detection telemetry:
 
-* 
-*
-*
+#### PowerShell Script
+
+The script, ``innocent.ps1``, will be downloaded from a phishing email received on ``wks01-timothy``. Once downloaded, it will execute.
+
+```
+* This is what the PS script's contents look like
+```
+
+#### Scheduled Tasks
+
+
+
+#### Registry Run Key
+
+
 
 ## 1.3 Detect
 
 > Use your chosen detection tools to identify the host, process, file or activity that flags activity by your chosen threat actor. Dashboards in Wazuh or your selected SIEM are encouraged, alternatively, canned queries with your conditions are fine too.
 
 ### Wazuh Configuration
+
+* Use Wazuh to monitor for suspicious file downloads or executions; create alerts for downloads from WAN-based servers (malicious Google Drive folder, etc.)
+* Use Wazuh to monitor for new scheduled tasks being created on a Wazuh agent
+* Use Wazuh to monitor for new entries being added to the registry run keys or startup folder
+
 
 ## 1.4 Roles and Responsibilities
 

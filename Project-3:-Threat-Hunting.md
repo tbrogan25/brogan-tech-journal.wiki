@@ -34,9 +34,11 @@ To cover their tracks, APT32 also cleared event log entries related to the execu
 
 #### Narrative
 
-My virtual network environment that I have built throughout the semester belongs to the Laotian government. The threat group APT32 aims to gain access to sensitive information about the government's political and economic activities with China. They will target the ``nginx01`` 
+My virtual network environment that I have built throughout the semester belongs to the Laotian government. The threat group APT32 aims to gain access to sensitive information about the government's political and economic activities with China. They have discovered the presence of the network, however, the Laotian government is not oblivious to cyber threats. 
 
-* Pick a machine that will be attacked. Make it a Wazuh agent if it is not already. (nginx01 >:) )
+They use a SIEM called Wazuh, a dashboardable security platform used for viewing event logs and potential indicators of compromise, to monitor their workstations. ``wks01-timothy`` is a Windows 10 workstation and Wazuh agent on the government LAN, and thus reports data to the local Wazuh server. APT32 has set their sights on this workstation because it is known that a specific employee uses their work email address on it.
+
+They will send a spearphishing email that can download a PowerShell script onto ``wks01-timothy,`` which will then create both a scheduled task and a registry run key that executes it upon startup. It also clears the event logs of the script running as to make it difficult for detection.
 
 #### TTPs in Action
 
@@ -48,7 +50,7 @@ The following actions adhere to typical APT32 tactics, techniques, and procedure
 
 ## 1.3 Detect
 
-> Use your chosen detection tools to identify the host, process, file or activity that flags activity by your chosen threat actor. Dashboards in wazuh or your selected SIEM are encouraged, alternatively, canned queries with your conditions are fine too.
+> Use your chosen detection tools to identify the host, process, file or activity that flags activity by your chosen threat actor. Dashboards in Wazuh or your selected SIEM are encouraged, alternatively, canned queries with your conditions are fine too.
 
 ### Wazuh Configuration
 

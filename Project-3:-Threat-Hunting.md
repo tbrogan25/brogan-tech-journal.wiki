@@ -34,9 +34,9 @@ To cover their tracks, APT32 also cleared event log entries related to the execu
 
 #### Narrative
 
-For my project, the narrative is as follows:
+My virtual network environment that I have built throughout the semester belongs to the Laotian government. The threat group APT32 aims to gain access to sensitive information about the government's political and economic activities with China. They will target the ``nginx01`` 
 
-My virtual network environment that I have built throughout the semester belongs to the Laotian government. The threat group APT32 wants to 
+* Pick a machine that will be attacked. Make it a Wazuh agent if it is not already. (nginx01 >:) )
 
 #### TTPs in Action
 

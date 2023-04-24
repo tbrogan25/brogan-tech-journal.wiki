@@ -44,19 +44,55 @@ They will send a spearphishing email that can download a PowerShell script onto 
 
 The following actions adhere to typical APT32 tactics, techniques, and procedures, which I will use to generate the proper detection telemetry:
 
+#### Phishing Email
+
+![image](https://user-images.githubusercontent.com/89802481/233874459-e9d138fc-7cac-438b-ae06-a408ea5bc616.png)
+
 #### PowerShell Script
 
-The script, ``innocent.ps1``, will be downloaded from a phishing email received on ``wks01-timothy``. Once downloaded, it will execute.
+The scripts, ``logon.ps1`` and ``payload.ps1``, will be downloaded from a phishing email received on ``wks01-timothy``. Once downloaded, ``logon.ps1`` will create a registry run key and schedule a task to execute the ``payload.ps1`` file upon user logon. Because this project's scope entails simply detecting the TTPs of an attack group, I have not actually created a malicious payload that will be executed upon each logon. Instead, the ``payload.ps1`` file will just write all running processes to a file. 
+
+##### ``logon.ps1``
 
 ```
-* This is what the PS script's contents look like
+# Creates registry run key to execute payload upon logon
+$scriptPath = "C:\Users\Tim\Documents\payload.ps1"
+$regPath = "HKEY_CURRENT_USER\SOFTWARE\Microsoft\Windows\CurrentVersion\Run"
+$regName = "Innocent Registry Entry"
+reg add $regPath /v $regName /t REG_SZ /d $scriptPath
+
+# Schedules a task to run the test.ps1 script at logon, regardless of power state
+$action = New-ScheduledTaskAction -Execute 'Powershell.exe' -Argument '-ExecutionPolicy Bypass -File "C:\Users\Tim\Documents\payload.ps1"'
+$trigger = New-ScheduledTaskTrigger -AtLogOn
+$settings = New-ScheduledTaskSettingsSet -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -Priority 4
+Register-ScheduledTask -Action $action -Trigger $trigger -TaskName "Innocent Scheduled Task" -Settings $settings -RunLevel Highest
 ```
+
+##### ``payload.ps1``
+
+```
+Get-Process | Out-File -FilePath C:\Users\Tim\Documents\processes.txt
+```
+
+Successful run of the ``logon.ps1`` file:
+
+![image](https://user-images.githubusercontent.com/89802481/233871973-2180055f-0e3f-4a5b-8925-e8f9ef0b743a.png)
+
+Successful creation of the ``processes.txt`` file after logon:
+
+![image](https://user-images.githubusercontent.com/89802481/233872297-fa52eadc-e568-4547-b345-e2423859c36f.png)
 
 #### Scheduled Tasks
 
+The creation of a registry run key that executes the ``payload.ps1`` file upon user logon:
 
+![image](https://user-images.githubusercontent.com/89802481/233871896-f85b8efb-4e1c-4ae4-b160-2320e1a54d0c.png)
 
 #### Registry Run Key
+
+The creation of a scheduled task that executes the ``payload.ps1`` file upon user logon:
+
+![image](https://user-images.githubusercontent.com/89802481/233872065-fa127d35-1a65-4926-9a72-52f979caabb9.png)
 
 
 
@@ -80,3 +116,7 @@ I was not on a team. However, some of the difficulties I faced were:
 ## Sources
 https://www.mandiant.com/resources/blog/cyber-espionage-apt32
 https://subscription.packtpub.com/book/security/9781800202092/11/ch11lvl1sec58/exercise-2-using-wazuh-to-add-powershell-script-block-logging
+https://pentestlab.blog/2019/10/01/persistence-registry-run-keys/
+https://www.lifewire.com/windows-registry-2625992
+https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/reg-add
+https://learn.microsoft.com/en-us/windows/win32/sysinfo/registry-value-types

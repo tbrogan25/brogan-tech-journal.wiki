@@ -44,11 +44,11 @@ They will send a spearphishing email that can download a PowerShell script onto 
 
 The following actions adhere to typical APT32 tactics, techniques, and procedures, which I will use to generate the proper detection telemetry:
 
-#### Phishing Email
+#### 1. Phishing Email
 
 ![image](https://user-images.githubusercontent.com/89802481/233874459-e9d138fc-7cac-438b-ae06-a408ea5bc616.png)
 
-#### PowerShell Script
+#### 2. PowerShell Script
 
 The scripts, ``logon.ps1`` and ``payload.ps1``, will be downloaded from a phishing email received on ``wks01-timothy``. Once downloaded, ``logon.ps1`` will create a registry run key and schedule a task to execute the ``payload.ps1`` file upon user logon. Because this project's scope entails simply detecting the TTPs of an attack group, I have not actually created a malicious payload that will be executed upon each logon. Instead, the ``payload.ps1`` file will just write all running processes to a file. 
 
@@ -82,13 +82,13 @@ Successful creation of the ``processes.txt`` file after logon:
 
 ![image](https://user-images.githubusercontent.com/89802481/233872297-fa52eadc-e568-4547-b345-e2423859c36f.png)
 
-#### Scheduled Tasks
+#### 3. Scheduled Tasks
 
 The creation of a registry run key that executes the ``payload.ps1`` file upon user logon:
 
 ![image](https://user-images.githubusercontent.com/89802481/233871896-f85b8efb-4e1c-4ae4-b160-2320e1a54d0c.png)
 
-#### Registry Run Key
+#### 4. Registry Run Key
 
 The creation of a scheduled task that executes the ``payload.ps1`` file upon user logon:
 

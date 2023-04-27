@@ -82,13 +82,13 @@ Successful creation of the ``processes.txt`` file after logon:
 
 ![image](https://user-images.githubusercontent.com/89802481/233872297-fa52eadc-e568-4547-b345-e2423859c36f.png)
 
-#### 3. Scheduled Tasks
+#### 3. Registry Run Key 
 
 The creation of a registry run key that executes the ``payload.ps1`` file upon user logon:
 
 ![image](https://user-images.githubusercontent.com/89802481/233871896-f85b8efb-4e1c-4ae4-b160-2320e1a54d0c.png)
 
-#### 4. Registry Run Key
+#### 4. Scheduled Tasks
 
 The creation of a scheduled task that executes the ``payload.ps1`` file upon user logon:
 

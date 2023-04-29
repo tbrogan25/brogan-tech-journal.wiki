@@ -102,9 +102,40 @@ The creation of a scheduled task that executes the ``payload.ps1`` file upon use
 
 ### Wazuh Configuration
 
-* Use Wazuh to monitor for suspicious file downloads or executions; create alerts for downloads from WAN-based servers (malicious Google Drive folder, etc.)
-* Use Wazuh to monitor for new scheduled tasks being created on a Wazuh agent
-* Use Wazuh to monitor for new entries being added to the registry run keys or startup folder
+``wks01-timothy`` is a Wazuh agent, so various implementations and configurations will be made to detect the above TTPs.
+
+#### 1. Detecting PowerShell Scripts
+
+Use Wazuh to monitor for the execution of PowerShell scripts
+
+Enabled Block Logging:
+![image](https://user-images.githubusercontent.com/89802481/234958379-961d5a71-1b87-4085-b0ef-f93c7b2980bd.png)
+
+Enabled Module Logging:
+![image](https://user-images.githubusercontent.com/89802481/234958562-30c13e63-1800-4681-abca-a0398253b4a5.png)
+
+Logs appearing in Event Viewer:
+![image](https://user-images.githubusercontent.com/89802481/234958207-8721eeec-e62a-445c-a2a4-a5eb185c621a.png)
+
+Editing agent.conf for wks01-timothy's group:
+![image](https://user-images.githubusercontent.com/89802481/234959457-7547efad-92cd-42ec-beb2-e6c08e0b861f.png)
+
+Editing rules:
+![image](https://user-images.githubusercontent.com/89802481/234962362-11a63ae5-ff56-4c03-91a3-6d193e365d3f.png)
+
+
+
+Editing Wazuh server configuration:
+![image](https://user-images.githubusercontent.com/89802481/234952937-9fd8b290-284d-4e6d-b174-1da1abd3bde6.png)
+
+``systemctl restart wazuh-manager``
+
+
+
+#### 2. Use Wazuh to monitor for new scheduled tasks being created
+
+
+#### 3. Use Wazuh to monitor for new entries being added to the registry run keys
 
 
 ## 1.4 Roles and Responsibilities

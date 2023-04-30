@@ -151,3 +151,4 @@ https://pentestlab.blog/2019/10/01/persistence-registry-run-keys/
 https://www.lifewire.com/windows-registry-2625992
 https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/reg-add
 https://learn.microsoft.com/en-us/windows/win32/sysinfo/registry-value-types
+https://www.youtube.com/watch?v=iWOzDs4euG4

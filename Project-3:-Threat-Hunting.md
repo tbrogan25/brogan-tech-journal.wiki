@@ -102,16 +102,20 @@ The creation of a scheduled task that executes the ``payload.ps1`` file upon use
 
 ### Wazuh Configuration
 
-``wks01-timothy`` is a Wazuh agent, so various implementations and configurations will be made to detect the above TTPs.
+``wks01-timothy`` is a Wazuh agent, so the following implementation and configurations will be made to detect the most crucial TTP of APT32.
 
 #### 1. Detecting PowerShell Scripts
 
-Use Wazuh to monitor for the execution of PowerShell scripts
+I will use Wazuh to monitor for the execution of PowerShell scripts. Because the aforementioned malicious scripts would have been automatically downloaded and executed in this scenario, I need to first generate logs that correspond with PowerShell script execution, then transfer those to Wazuh.
+
+First, I enabled PowerShell Script Block Logging and Module Logging, both of which are GPO settings that produces logs for each line of code that is executed. This means that, once enabled, all PowerShell commands that I type or execute should generate an individual log.
 
 Enabled Block Logging:
+
 ![image](https://user-images.githubusercontent.com/89802481/234958379-961d5a71-1b87-4085-b0ef-f93c7b2980bd.png)
 
 Enabled Module Logging:
+
 ![image](https://user-images.githubusercontent.com/89802481/234958562-30c13e63-1800-4681-abca-a0398253b4a5.png)
 
 Logs appearing in Event Viewer:

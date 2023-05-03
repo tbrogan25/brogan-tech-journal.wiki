@@ -164,6 +164,10 @@ Now when I enter a command into a PowerShell terminal on ``wks01``, it appears i
 
 I was not on a team. However, some of the difficulties I faced were:
 
+* Generating PowerShell logs. The ``Turn on Module Logging`` GPO was required to generate the logs, but most online guides only detailed enabling the first ``Turn on PowerShell Script Block Logging`` setting. I found the solution by messing around with the similar GPO settings in the same subfolder.
+
+* Understanding the relationship between the Wazuh agent and server regarding the rules and location of the logs was initially confusing to me. It was hard to wrap my head around: should these config files be edited on the server or agent, or both? Where are the rules being implemented physically? After experimenting with the project, I was able to understand the process more.
+
 ## Sources
 https://www.mandiant.com/resources/blog/cyber-espionage-apt32
 https://subscription.packtpub.com/book/security/9781800202092/11/ch11lvl1sec58/exercise-2-using-wazuh-to-add-powershell-script-block-logging

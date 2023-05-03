@@ -118,28 +118,44 @@ Enabled Module Logging:
 
 ![image](https://user-images.githubusercontent.com/89802481/234958562-30c13e63-1800-4681-abca-a0398253b4a5.png)
 
+Once these were both enabled, logs would appear in Event Viewer under ``Applications and Services Logs > Windows PowerShell``. 
+
 Logs appearing in Event Viewer:
+
 ![image](https://user-images.githubusercontent.com/89802481/234958207-8721eeec-e62a-445c-a2a4-a5eb185c621a.png)
 
+Next, I needed to get these logs from the local ``wks01-timothy`` machine to the Wazuh dashboard. The ``wks01`` machine is part of the ``windows`` agent group, so I edited the ``agent.conf`` file in the Wazuh dashboard to look for the PowerShell event logs in a specific location.
+
 Editing agent.conf for wks01-timothy's group:
+
 ![image](https://user-images.githubusercontent.com/89802481/234959457-7547efad-92cd-42ec-beb2-e6c08e0b861f.png)
 
+Next, I added rules to the ``local_rules.xml`` file on the Wazuh server. These four rules create different headers or names for each log that correspond to their relevance, including:
+
+* ``PowerShell Information EventLog``
+* ``PowerShell Warning EventLog``
+* ``PowerShell Error EventLog``
+* ``PowerShell Critical EventLog``
+
 Editing rules:
+
 ![image](https://user-images.githubusercontent.com/89802481/234962362-11a63ae5-ff56-4c03-91a3-6d193e365d3f.png)
 
-
+Lastly, I needed to edit the Wazuh server's ``ossec.conf`` file and also point it to the location of the logs.
 
 Editing Wazuh server configuration:
+
 ![image](https://user-images.githubusercontent.com/89802481/234952937-9fd8b290-284d-4e6d-b174-1da1abd3bde6.png)
+
+I then restarted the ``wazuh-manager`` service.
 
 ``systemctl restart wazuh-manager``
 
+Now when I enter a command into a PowerShell terminal on ``wks01``, it appears in Wazuh as an event log containing the contents of the same command.
 
+![image](https://user-images.githubusercontent.com/89802481/236043208-74949264-0660-44a3-968f-dfbda46c21a5.png)
 
-#### 2. Use Wazuh to monitor for new scheduled tasks being created
-
-
-#### 3. Use Wazuh to monitor for new entries being added to the registry run keys
+![image](https://user-images.githubusercontent.com/89802481/236043333-a4704ccc-9cd5-475e-be7f-f954d79a4665.png)
 
 
 ## 1.4 Roles and Responsibilities

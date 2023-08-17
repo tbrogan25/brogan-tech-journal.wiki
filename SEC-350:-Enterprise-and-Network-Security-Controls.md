@@ -15,7 +15,6 @@ In this course, I examined network-based threats, whether originating from the I
 * [[Assessment Prep]]
 * [[9.1: Adhoc VPN with SSH]]
 * [[Project 2: VPN]]
-* [[10.1: Wazuh & Windows Logging]]
 * [[Project 3: Threat Hunting]]
 
 ### [[Lecture Notes]]

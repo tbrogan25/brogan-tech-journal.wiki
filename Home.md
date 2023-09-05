@@ -9,7 +9,9 @@
 * [[SYS-265: System Administration and Network Services II]]
 * [[SYS-320: Automation and Scripting]]
 * [[SEC-260: Web and Applications Security]]
+* [[SEC-335: Ethical Hacking & Penetration Testing]]
 * [[SEC-350: Enterprise and Network Security Controls]]
+
 
 
 ## Other
